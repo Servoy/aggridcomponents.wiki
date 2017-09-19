@@ -31,8 +31,9 @@ TODO describe how databrodcast is handled
 describe record selection not enabled in grouping grid
 ***
 
+### Configuration
 
-The table is configurable from *Properties View* - in Developer. 
+The table is configurable from *Properties View* - in Developer. In the future more properties will be configurable at runtime via scripting.
 
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
