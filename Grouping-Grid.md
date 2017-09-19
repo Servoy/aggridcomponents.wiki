@@ -29,6 +29,15 @@ The table is configurable from *Properties View* - in Developer.
 
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
+# Styling Grouping Grid
+
+There are several CSS class selectors you can use for fine-grained styling of the grouping table component.
+
+| element selector | summary 
+| :--------------| :------------------------ |
+| .ag-table                 | style the whole table component |
+
+
 # Column
 
 | Property   | Type          | Default       | Description
