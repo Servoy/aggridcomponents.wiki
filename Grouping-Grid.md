@@ -19,9 +19,9 @@ The table can be grouped on any foundset's dataprovider or related dataprovider 
 Table of contents
 - [Getting Started](#getting-started)
 - [Column](#column)
-- [Styling Grouping Grid](#styling-groupingtable)
-- [Grouping Grid Properties](#groupingtable-properties)
-- [Grouping Grid Events](#groupingtable-events)
+- [Styling Grouping Grid](#styling-grouping-grid)
+- [Grouping Grid Properties](#grouping-grid-properties)
+- [Grouping Grid Events](#grouping-grid-events)
 
 # Getting Started
 
