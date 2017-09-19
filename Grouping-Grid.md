@@ -22,7 +22,6 @@ Table of contents
 - [Styling Grouping Grid](#styling-groupingtable)
 - [Grouping Grid Properties](#groupingtable-properties)
 - [Grouping Grid Events](#groupingtable-events)
-- [Grouping Grid API](#groupingtable-api)
 
 # Getting Started
 
@@ -30,6 +29,21 @@ The table is configurable from *Properties View* - in Developer.
 
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
+# Column
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| DataProvider         |            |  | The dataprovider of the column. |
+| Boolean         | enableRowGroup | true  | Allow the user to group or ungroup the column. |
+| String         | format |  | The format to be use for the dataprovider. |
+| String          | headerStyleClass     |  | The column's header style Classes. |
+| String          | headerTitle     |  | The column's header text. |
+| Number          | rowGroupIndex  |  | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. When the rowGroupIndex is not the defined the column is not used as group criteria.
+| String          | styleClass      |  | Column style Classes added to each row. |
+| DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. |
+| Valuelist         | valuelist | true  | Valuelist to resolve the dataprovider realValue into the displayValue. |
+| Boolean         | visible | true  | if the table is visible or not. |
+| Number         | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
 
 # Grouping Grid Properties
 
