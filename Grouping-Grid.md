@@ -2,6 +2,17 @@ Grouping Grid is a **read-only** table providing advanced functionalities such a
 
 This table component is designed to work with large data, potentially infinite, since data is loaded lazily into the table even when grouped; group nodes are loaded lazily with incremental scrolling and children of groups are loaded only when the nodes are expanded; also children of groups are loaded incrementally with scrolling.
 
+![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
+
+# Table of contents
+- [General](#general)
+- [Column](#column)
+- [Styling Grouping Grid](#styling-grouping-grid)
+- [Grouping Grid Properties](#grouping-grid-properties)
+- [Grouping Grid Events](#grouping-grid-events)
+
+# General
+
 **Important !** Grouping is not yet supported for foundset having multiple primary key columns. To use grouping feature of this component the foundset **MUST** have a single primary key.
 
 **Note**: since all data is loaded lazily on demand, the grid doesn't provide any built in aggregation functionality such as count, sum, max, min etc.
@@ -14,16 +25,12 @@ The table can be grouped on any foundset's dataprovider or related dataprovider 
  
 **Important !** Calculations Aggregations or form variables SHOULD not be used in group mode and _enableRowGroup_ MUST be set to false.
 
-![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
+### Databroadcast
 
-Table of contents
-- [Getting Started](#getting-started)
-- [Column](#column)
-- [Styling Grouping Grid](#styling-grouping-grid)
-- [Grouping Grid Properties](#grouping-grid-properties)
-- [Grouping Grid Events](#grouping-grid-events)
+TODO describe how databrodcast is handled
+describe record selection not enabled in grouping grid
+***
 
-# Getting Started
 
 The table is configurable from *Properties View* - in Developer. 
 
