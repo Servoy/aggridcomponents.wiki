@@ -6,6 +6,8 @@ This table component is designed to work with large data, potentially infinite, 
 
 **Note**: since all data is loaded lazily on demand, the grid doesn't provide any built in aggregation functionality such as count, sum, max, min etc.
 
+![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
+
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
 The table fetch data from a foundset; as common table components it can be bound to the form's foundset, to a related foundset, to a separate foundset or to a named foundset. It has typical table features, (fixed) table header, formats, styling, column resize, column sort, valuelist support (for translating a real value to a display value). The model and API can be seen in Servoy Developer.
