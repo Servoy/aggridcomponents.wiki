@@ -6,10 +6,6 @@ This table component is designed to work with large data, potentially infinite, 
 
 **Note**: since all data is loaded lazily on demand, the grid doesn't provide any built in aggregation functionality such as count, sum, max, min etc.
 
-![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
-
-It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
-
 The table fetch data from a foundset; as common table components it can be bound to the form's foundset, to a related foundset, to a separate foundset or to a named foundset. It has typical table features, (fixed) table header, formats, styling, column resize, column sort, valuelist support (for translating a real value to a display value). The model and API can be seen in Servoy Developer.
 
 When there are no groups it behaves like a common readOnly table, however it has a limited set of features compared to the default table of Servoy or the [Servoy Extra Table](https://github.com/Servoy/servoy-extra-components/wiki/Table).
@@ -18,6 +14,49 @@ The table can be grouped on any foundset's dataprovider or related dataprovider 
  
 **Important !** Calculations Aggregations or form variables SHOULD not be used in group mode and _enableRowGroup_ MUST be set to false.
 
-TODO: Read the feature list.
+![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
+
+Table of contents
+- [Getting Started](#getting-started)
+- [Column](#column)
+- [Styling Grouping Grid](#styling-groupingtable)
+- [Grouping Grid Properties](#groupingtable-properties)
+- [Grouping Grid Events](#groupingtable-events)
+- [Grouping Grid API](#groupingtable-api)
+
+# Getting Started
 
 The table is configurable from *Properties View* - in Developer. 
+
+It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
+
+
+# Grouping Grid Properties
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| Column         | columns           |  | List all columns to be used in table as dataprovider. |
+| Boolean         | enableColumnResize | true  | Allow the user to resize columns. |
+| Boolean         | enableSorting | true  | Enable column sorting by clickin on the column's header. |
+| Boolean         | groupUserEntireRow | true  | When true the group takes the entire row. |
+| String          | iconGroupContracted  | glyphicon glyphicon-plus ag-icon | Font Icon used as icon for the group row when is contracted. |
+| String          | iconGroupExpanded | glyphicon glyphicon-minus ag-icon | Font Icon used as icon for the group row when is expanded. |
+| String          | iconSortAscending | | Font Icon used when a column is sorted ascending. |
+| String          | iconSortDescending     | | Font Icon used when a column is sorted descending. |
+| String          | iconSortUnSort     | | Font Icon used when a column is not sorted. |
+| JSFoundset      | myFoundset | The form's foundset | The foundset where data are fetched from. |
+| Number          | responsiveHeight | 300 | Table's height to be set in a responsive form. |
+| Number          | rowHeight | 25 | The height in pixels of the table's rows. |
+| DataProvider    | rowStyleClassDataprovider | | Use dataSource calculation as rowStyleClassDataprovider to set styleClass conditionally to rows. The calculation should return the class name (or names) to be applied to the row. |
+| String          | styleClass      |  | Table style Classes. |
+| String          | tooltipTextRefreshData      | Refresh for latest data ! | Tooltip text shown when hovering the refresh button. |
+| Boolean         | visible | true  | if the table is visible or not. |
+
+# Grouping Grid Events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onCellClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user clicks on a table cell. |
+| onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell.  |
+
+
