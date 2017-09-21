@@ -75,6 +75,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | iconSortAscending | | Font Icon used when a column is sorted ascending. |
 | String          | iconSortDescending     | | Font Icon used when a column is sorted descending. |
 | String          | iconSortUnSort     | | Font Icon used when a column is not sorted. |
+| String          | iconRefreshData| glyphicon glyphicon-refresh | Font Icon for the refresh data action. |
 | JSFoundset      | myFoundset | The form's foundset | The foundset where data are fetched from. |
 | Number          | responsiveHeight | 300 | Table's height to be set in a responsive form. |
 | Number          | rowHeight | 25 | The height in pixels of the table's rows. |
@@ -90,4 +91,11 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onCellClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user clicks on a table cell. |
 | onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell.  |
 
+
+# Grouping Grid API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| notifyDataChange |  |  |  Notify the component about a data change. Makes the component aware of a data change that requires a refresh data. Call this method when you are aware of a relevant data change in the foundset which may affect data grouping (e.g. group node created or removed). The component will alert the user of the data change and will suggest the user to perform a refresh. |
+| refreshData| |  | Force a full refresh of the data. Note that all groups will be collapsed when a refresh is perfomed.  |
 
