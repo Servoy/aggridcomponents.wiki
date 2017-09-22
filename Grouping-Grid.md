@@ -9,22 +9,34 @@ This table component is designed to work with large data, potentially infinite, 
 ![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
 
 # Table of contents
-- [General](#general)
+- [Features](#features)
 - [Column](#column)
 - [Styling Grouping Grid](#styling-grouping-grid)
 - [Grouping Grid Properties](#grouping-grid-properties)
 - [Grouping Grid Events](#grouping-grid-events)
 - [Grouping Grid API](#grouping-grid-api)
 
-# General
+# Features
 
 The table fetch data from a foundset; as common table components it can be bound to the form's foundset, to a related foundset, to a separate foundset or to a named foundset. It has typical table features, (fixed) table header, formats, styling, column resize, column sort, valuelist support (for translating a real value to a display value). The model and API can be seen in Servoy Developer.
-
-When there are no groups it behaves like a common readOnly table, however it has a limited set of features compared to the default table of Servoy or the [Servoy Extra Table](https://github.com/Servoy/servoy-extra-components/wiki/Table).
 
 The table can be grouped on any foundset's dataprovider or related dataprovider by setting the _rowGroupIndex_ in the column's properties. The grouped columns can be configured at design time and the user can change grouping criteria at runtime if enableRowGroup is true.
  
 **IMPORTANT !** Calculations Aggregations or form variables SHOULD not be used in group mode and _enableRowGroup_ MUST be set to false.
+
+When there are no groups it behaves like a common readOnly table, however it has a limited set of features compared to the default table of Servoy or the [Servoy Extra Table](https://github.com/Servoy/servoy-extra-components/wiki/Table).
+
+### Unsupported features
+
+Currently the table doesn't support the following features
+
+- The grouping cannot be performed if the foundset has multiple primary keys. A single primary key is required.
+- Columns definition is fixed at design time and cannot be changed at runtime; the user can use the built in column menu to change grouping criteria, grouping and ungrouping columns (if allowed by design).
+- The user cannot use keyboard arrows to navigate the table.
+- The user cannot change the columns position with drag&drop.
+- The table doesn't support paging but only infinite scrolling.
+
+At Servoy we are aware of the importance of these features and our intention is to integrate relevant features during the next releases of the grouping grid component.
 
 ### Data changes and Data broadcast
 
@@ -34,12 +46,19 @@ This is not the case when the table is grouping one ore more columns; a data upd
 
 The table lets the user to ask for latest data with a “Refresh Data” action; the refresh button will show up to the top-right corner of the table when there are grouped columns.
 
-When the table receives any data change ( either a record insert, a record delete or a record update for any of the columns in table ) which affect the records in it’s viewport, the table will notify the user highlighting the “Refresh Data” action; by default the refresh button is colored as orange to notify the user of a pending data change. You can style in CSS the refresh button when highlighted with the _.ag-table-dirty-cache_ style Class.
+When the table receives any data change ( either a record insert, a record delete or a record update for any of the columns in table ) which affect the records in it’s viewport, the table will notify the user highlighting the “Refresh Data” action; by default the refresh button is colored as orange to notify the user of a pending data change. You can style in CSS the refresh button when highlighted with the _.ag-table-info-notify_ style Class.
 
 Notice that, for obvious perfomance reasons, the table components won’t listen for data changes on the whole foundset’s table (and related foundset table) but only for the data in table's viewport; the implication of this is that if a table record, which is not in viewport, is being updated (for instance the client receives a data broadcast from another client) the table component won’t be notified even if the update may result in a new group node within the table viewport.
 
 If you would like to notify the table component of ANY data change, you can use the notifyDataChange api of the component. The [notifyDataChange](#grouping-grid-api) api is best use in conjunction with the onDataBroadcast event of Servoy to notify the table of any data change from other clients and with the onAfterRecordInsert, onAfterRecordUpdate, onAfterRecordDelete events to notify the table of any data changes within the client; the client doesn’t receive a data broadcast notification for it’s own changes, therefore if the foundset’s record (or the related foundset’s record if related dataproviders are used in columns), which are not in the viewport, are changed in background you can rely on the onAfterRecordInsert/Update/Delete, or proactively notify the table component in your business logic. Please note that it’s not necessary to notify the table component is the component is not visible; the component will always present the latest data when rendered again.
 
+### Record selection
+
+When the table is showing plain rows without grouped columns it highlights the selected record in foundset; 
+if the selected record in foundset is changed serverside the table will change the selection to the new record however it won't scroll to the selected record but will remain to it's position.
+
+When the table is grouping one ore more columns instead the record selection is disabled. If you would like to use change the selected record in foundset you can use the onCellClickEvent to change record selection on the foundset.
+Please note that the foundsetIndex param of the onCellClickEvent will always be -1 when there are grouped columns; use the pks of the record object to select the clicked record.
 
 TODO describe record selection not enabled in grouping grid
 ***
@@ -57,6 +76,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | element selector | summary 
 | :--------------| :------------------------ |
 | .ag-table                 | style the whole table component |
+| .ag-table-info            | style the refresh icon |
+| .ag-table-info-nofity     | style the refresh icon when is notified of pending data changes |
 
 
 # Column
@@ -101,8 +122,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onCellClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user clicks on a table cell. |
-| onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell.  |
+| onCellClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
+| onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 
 
 # Grouping Grid API
