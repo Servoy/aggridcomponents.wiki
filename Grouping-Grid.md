@@ -26,7 +26,7 @@ The table can be grouped on any foundset's dataprovider or related dataprovider 
  
 **Important !** Calculations Aggregations or form variables SHOULD not be used in group mode and _enableRowGroup_ MUST be set to false.
 
-### Databroadcast
+### Data changes and Databroadcast
 
 When there are no grouped columns the table receives all data changes and updates spontaneously it's rows presenting always the latest data.
 describe record selection not enabled in grouping grid
@@ -98,5 +98,5 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | notifyDataChange |  |  |  Notify the component about a data change. Makes the component aware of a data change. Call this method when you are aware of a relevant data change in the foundset which may affect data grouping (e.g. group node created or removed). Highlight the refresh action button to indicate to the user new data is available. |
-| refreshData| |  | Force a full refresh of the data. Note that all groups will be collapsed when a refresh is perfomed.  |
+| refreshData| |  | Force a full refresh of the data. **WARNING!** be aware that calling this API results in bad user experience since all group nodes will be collapsed instantaneously.  |
 
