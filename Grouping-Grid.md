@@ -60,8 +60,6 @@ if the selected record in foundset is changed serverside the table will change t
 When the table is grouping one ore more columns instead the record selection is disabled. If you would like to use change the selected record in foundset you can use the onCellClickEvent to change record selection on the foundset.
 Please note that the foundsetIndex param of the onCellClickEvent will always be -1 when there are grouped columns; use the pks of the record object to select the clicked record.
 
-TODO describe record selection not enabled in grouping grid
-***
 
 ### Configuration
 
