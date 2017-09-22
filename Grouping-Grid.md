@@ -28,18 +28,20 @@ The table can be grouped on any foundset's dataprovider or related dataprovider 
 
 ### Data changes and Data broadcast
 
-When the table is showing plain rows without grouped columns it updates spontaneously it’s rows at any data change which affect the rows visible in the table viewport; as common tables in Servoy the table component receive foundset updates which may be originated from a foundset update within the client itself or from a data broadcast update.; it always presents the latest data to the user when the columns are not grouped. 
+When the table is showing plain rows without grouped columns it updates spontaneously it’s rows at any data change which affect the rows visible in the table viewport; as common tables in Servoy the table component receive foundset updates which may be originated from a foundset update within the client itself or from a data broadcast update; it always presents the latest data to the user when the columns are not grouped. 
 
 This is not the case when the table is grouping one ore more columns; a data update may affect how the group are displayed; a new group node or sub-node may be created or even removed after a data update. Adding and removing groups on the fly will result on a bad user experience therefore the table component doesn’t react proactively to data updates. 
 
-The table let the user to ask for latest data with a “Refresh Data” action; the refresh button will show up to the top-right corner of the table when there are grouped columns.
+The table lets the user to ask for latest data with a “Refresh Data” action; the refresh button will show up to the top-right corner of the table when there are grouped columns.
 
-When the table receives any data change ( either a record insert, a record delete or a record update for any of the columns in table ) which affect the records in it’s viewport, the table will notify the user highlighting the “Refresh Data” action; by default the refresh button is colored as orange to notify the user of a pending data change. You can use the .ag-table-dirty-cache to customize the of refresh button style when highlighted.
+When the table receives any data change ( either a record insert, a record delete or a record update for any of the columns in table ) which affect the records in it’s viewport, the table will notify the user highlighting the “Refresh Data” action; by default the refresh button is colored as orange to notify the user of a pending data change. You can style in CSS the refresh button when highlighted with the _.ag-table-dirty-cache_ style Class.
 
-Also, for obvious perfomance reasons, the table components won’t listen for data changes on the whole foundset’s table (and related foundset table) but only for the data in viewport; the implication of this is that if a table record, which is not in viewport, is being updated (for instance the client receives a data broadcast from another client) the table component won’t be notified even if the update may result in a new group node within the table viewport.
+Notice that, for obvious perfomance reasons, the table components won’t listen for data changes on the whole foundset’s table (and related foundset table) but only for the data in table's viewport; the implication of this is that if a table record, which is not in viewport, is being updated (for instance the client receives a data broadcast from another client) the table component won’t be notified even if the update may result in a new group node within the table viewport.
+
+If you would like to notify the table component of ANY data change, you can use the notifyDataChange api of the component. The [notifyDataChange](#grouping-grid-api) api is best use in conjunction with the onDataBroadcast event of Servoy to notify the table of any data change from other clients and with the onAfterRecordInsert, onAfterRecordUpdate, onAfterRecordDelete events to notify the table of any data changes within the client; the client doesn’t receive a data broadcast notification for it’s own changes, therefore if the foundset’s record (or the related foundset’s record if related dataproviders are used in columns), which are not in the viewport, are changed in background you can rely on the onAfterRecordInsert/Update/Delete, or proactively notify the table component in your business logic. Please note that it’s not necessary to notify the table component is the component is not visible; the component will always present the latest data when rendered again.
 
 
-describe record selection not enabled in grouping grid
+TODO describe record selection not enabled in grouping grid
 ***
 
 ### Configuration
