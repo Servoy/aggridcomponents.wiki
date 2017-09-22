@@ -89,9 +89,9 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | headerTitle     |  | The column's header text. |
 | Number          | rowGroupIndex  |  | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. When the rowGroupIndex is not the defined the column is not used as group criteria.
 | String          | styleClass      | ag-fresh | Table style Classes. |
-| DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. **Note** rowStyleClassDataprovider is not applied to grouped rows. |
-| Valuelist       | valuelist | true  | Valuelist to resolve the dataprovider realValue into the displayValue. |
-| Boolean         | visible | true  | if the table is visible or not. |
+| DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. **Note** styleClassDataprovider is not applied to grouped rows. |
+| Valuelist       | valuelist | true | Valuelist to resolve the dataprovider realValue into the displayValue. |
+| Boolean         | visible | true | if the table is visible or not. |
 | Number          | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
 
 # Grouping Grid Properties
@@ -99,9 +99,9 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | Column         | columns           |  | List all columns to be used in table as dataprovider. |
-| Boolean         | enableColumnResize | true  | Allow the user to resize columns. |
-| Boolean         | enableSorting | true  | Enable column sorting by clickin on the column's header. |
-| Boolean         | groupUserEntireRow | true  | When true the group takes the entire row. |
+| Boolean         | enableColumnResize | true | Allow the user to resize columns. |
+| Boolean         | enableSorting | true | Enable column sorting by clickin on the column's header. |
+| Boolean         | groupUserEntireRow | true | When true the group takes the entire row. |
 | String          | iconGroupContracted  | glyphicon glyphicon-plus ag-icon | Font Icon used as icon for the group row when is contracted. |
 | String          | iconGroupExpanded | glyphicon glyphicon-minus ag-icon | Font Icon used as icon for the group row when is expanded. |
 | String          | iconSortAscending | | Font Icon used when a column is sorted ascending. |
