@@ -32,7 +32,7 @@ Currently the table doesn't support the following features
 
 - The grouping cannot be performed if the foundset has multiple primary keys. A single primary key is required.
 - Columns definition is fixed at design time and cannot be changed at runtime; the user can use the built in column menu to change grouping criteria, grouping and ungrouping columns (if allowed by design).
-- The user cannot use keyboard arrows to navigate the table.
+- The user cannot use the keyboard to navigate the table rows.
 - The user cannot change the columns position with drag&drop.
 - The table doesn't support paging but only infinite scrolling.
 
