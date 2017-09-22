@@ -89,7 +89,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | headerTitle     |  | The column's header text. |
 | Number          | rowGroupIndex  |  | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. When the rowGroupIndex is not the defined the column is not used as group criteria.
 | String          | styleClass      | ag-fresh | Table style Classes. |
-| DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. |
+| DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. **Note** rowStyleClassDataprovider is not applied to grouped rows. |
 | Valuelist       | valuelist | true  | Valuelist to resolve the dataprovider realValue into the displayValue. |
 | Boolean         | visible | true  | if the table is visible or not. |
 | Number          | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
@@ -111,7 +111,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | JSFoundset      | myFoundset | The form's foundset | The foundset where data are fetched from. |
 | Number          | responsiveHeight | 300 | Table's height to be set in a responsive form. |
 | Number          | rowHeight | 25 | The height in pixels of the table's rows. |
-| DataProvider    | rowStyleClassDataprovider | | Use dataSource calculation as rowStyleClassDataprovider to set styleClass conditionally to rows. The calculation should return the class name (or names) to be applied to the row. |
+| DataProvider    | rowStyleClassDataprovider | | Use dataSource calculation as rowStyleClassDataprovider to set styleClass conditionally to rows. The calculation should return the class name (or names) to be applied to the row. **Note** rowStyleClassDataprovider is not applied to grouped rows. |
 | String          | styleClass      |  | Table style Classes. |
 | String          | tooltipTextRefreshData      | Refresh for latest data ! | Tooltip text shown when hovering the refresh button. |
 | Boolean         | visible | true  | if the table is visible or not. |
