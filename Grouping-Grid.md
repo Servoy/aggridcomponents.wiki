@@ -84,7 +84,12 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | .ag-row even              | style the even rows |
 | .ag-row-odd               | style the odd rows |
 | .ag-cell                  | style the table cell |
-| .ag-row-level-x           | style the row within group level x (x is the level number, starting from 0) |
+| .ag-row-level-x           | style the row at group level x; when rows are grouped each row will have a row-level-x class where x is the level index, starting from 0. |
+| .ag-icon                  | style the icons. |
+| .ag-column-drop-cell      | style the droppable column in the row group panel |
+| .ag-column-drop-cell-text      | style the label in the droppable column of the row group panel |
+| .ag-column-drop-cell-button    | style the remove button in the droppable column of the row group panel |
+
 
 # Column
 
