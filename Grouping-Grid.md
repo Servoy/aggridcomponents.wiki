@@ -76,7 +76,15 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | .ag-table                 | style the whole table component |
 | .ag-table-info            | style the refresh icon |
 | .ag-table-info-nofity     | style the refresh icon when is notified of pending data changes |
-
+| .ag-header                | the table header |
+| .ag-body                  | the table body |
+| .ag-header-cell           | style the header cell |
+| .ag-header-label          | style the label text |
+| .ag-row                   | style the row |
+| .ag-row even              | style the even rows |
+| .ag-row-odd               | style the odd rows |
+| .ag-cell                  | style the table cell |
+| .ag-row-level-x           | style the row within group level x (x is the level number, starting from 0) |
 
 # Column
 
