@@ -1,20 +1,20 @@
-Grouping Grid is a **read-only** table providing advanced functionalities such as row grouping.
+Grouping Table is a **read-only** table providing advanced functionalities such as row grouping.
 
 This table component is designed to work with large data, potentially infinite, since data is loaded lazily into the table even when grouped; group nodes are loaded lazily with incremental scrolling and children of groups are loaded only when the nodes are expanded; also children of groups are loaded incrementally with scrolling.
 
 **IMPORTANT !** Grouping is not yet supported for foundset having multiple primary key columns. To use grouping feature of this component the foundset **MUST** have a single primary key.
 
-**Note**: since all data is loaded lazily on demand, the grid doesn't provide any built in aggregation functionality such as count, sum, max, min etc.
+**Note**: since all data is loaded lazily on demand, the table doesn't provide any built in aggregation functionality such as count, sum, max, min etc.
 
-![Grouping Grid](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
+![Grouping Table](https://content.screencast.com/users/paronne/folders/Jing/media/2ca0768f-31b7-46ef-943b-f321efbed884/2017-09-19_1326.png)
 
 # Table of contents
 - [Features](#features)
 - [Column](#column)
-- [Styling Grouping Grid](#styling-grouping-grid)
-- [Grouping Grid Properties](#grouping-grid-properties)
-- [Grouping Grid Events](#grouping-grid-events)
-- [Grouping Grid API](#grouping-grid-api)
+- [Styling Grouping Table](#styling-grouping-table)
+- [Grouping Table Properties](#grouping-table-properties)
+- [Grouping Table Events](#grouping-table-events)
+- [Grouping Table API](#grouping-table-api)
 
 # Features
 
@@ -36,7 +36,7 @@ Currently the table doesn't support the following features
 - The user cannot change the columns position with drag&drop.
 - The table doesn't support paging but only infinite scrolling.
 
-At Servoy we are aware of the importance of these features and our intention is to integrate relevant features during the next releases of the grouping grid component.
+At Servoy we are aware of the importance of these features and our intention is to integrate relevant features during the next releases of the grouping table component.
 
 ### Data changes and Data broadcast
 
@@ -50,7 +50,7 @@ When the table receives any data change ( either a record insert, a record delet
 
 Notice that, for obvious perfomance reasons, the table components won’t listen for data changes on the whole foundset’s table (and related foundset table) but only for the data in table's viewport; the implication of this is that if a table record, which is not in viewport, is being updated (for instance the client receives a data broadcast from another client) the table component won’t be notified even if the update may result in a new group node within the table viewport.
 
-If you would like to notify the table component of ANY data change, you can use the notifyDataChange api of the component. The [notifyDataChange](#grouping-grid-api) api is best use in conjunction with the onDataBroadcast event of Servoy to notify the table of any data change from other clients and with the onAfterRecordInsert, onAfterRecordUpdate, onAfterRecordDelete events to notify the table of any data changes within the client; the client doesn’t receive a data broadcast notification for it’s own changes, therefore if the foundset’s record (or the related foundset’s record if related dataproviders are used in columns), which are not in the viewport, are changed in background you can rely on the onAfterRecordInsert/Update/Delete, or proactively notify the table component in your business logic. Please note that it’s not necessary to notify the table component is the component is not visible; the component will always present the latest data when rendered again.
+If you would like to notify the table component of ANY data change, you can use the notifyDataChange api of the component. The [notifyDataChange](#grouping-table-api) api is best use in conjunction with the onDataBroadcast event of Servoy to notify the table of any data change from other clients and with the onAfterRecordInsert, onAfterRecordUpdate, onAfterRecordDelete events to notify the table of any data changes within the client; the client doesn’t receive a data broadcast notification for it’s own changes, therefore if the foundset’s record (or the related foundset’s record if related dataproviders are used in columns), which are not in the viewport, are changed in background you can rely on the onAfterRecordInsert/Update/Delete, or proactively notify the table component in your business logic. Please note that it’s not necessary to notify the table component is the component is not visible; the component will always present the latest data when rendered again.
 
 ### Record selection
 
@@ -67,7 +67,7 @@ The table is configurable from *Properties View* - in Developer. In the future m
 
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
-# Styling Grouping Grid
+# Styling Grouping Table
 
 There are several CSS class selectors you can use for fine-grained styling of the grouping table component.
 
@@ -107,7 +107,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | visible | true | if the table is visible or not. |
 | Number          | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
 
-# Grouping Grid Properties
+# Grouping Table Properties
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
@@ -129,7 +129,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | tooltipTextRefreshData      | Refresh for latest data ! | Tooltip text shown when hovering the refresh button. |
 | Boolean         | visible | true  | if the table is visible or not. |
 
-# Grouping Grid Events
+# Grouping Table Events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
@@ -137,7 +137,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 
 
-# Grouping Grid API
+# Grouping Table API
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
