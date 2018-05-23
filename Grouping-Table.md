@@ -136,6 +136,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onCellClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
+| onCelldoubleClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user double clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 | onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 
 
