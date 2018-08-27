@@ -135,7 +135,13 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | DataProvider    | rowStyleClassDataprovider | | Use dataSource calculation as rowStyleClassDataprovider to set styleClass conditionally to rows. The calculation should return the class name (or names) to be applied to the row. |
 | String          | styleClass      |  | Table style Classes. |
 | String          | tooltipTextRefreshData      | Refresh for latest data ! | Tooltip text shown when hovering the refresh button. |
-| Boolean         | visible | true  | if the table is visible or not. |
+| Boolean         | visible | true  | If the table is visible or not. |
+| Boolean         | enableColumnMove | true | If moving of columns is enabled. |
+| Boolean         | showColumnsMenuTab | false | If the column selection panel should be shown in the column menu. |
+| ToolPanelConfig | toolPanelConfig | | Tool panel configuration options. |
+| IconConfig      | iconConfig | | Icons configuration options. |
+| Map             | gridOptions | | Map where additional grid properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-properties/ ).
+| Map             | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
 
 # Grouping Table Events
 
