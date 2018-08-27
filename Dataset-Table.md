@@ -13,26 +13,26 @@
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | String    | headerGroup |  |  |
 | String    | headerGroupStyleClass | | |
-| String    | headerTitle | | |
-| String    | headerStyleClass | | |
+| String    | headerTitle | | The column's header text. |
+| String    | headerStyleClass | | The column's header style Classes. |
 | String    | dataprovider | | |
-| String    | styleClass | | |
-| Boolean   | visible | true | |
-| Number    | width | 0 | |
-| Number    | minWidth | | |
-| Number    | maxWidth | | |
-| Boolean   | enableRowGroup | true | |
-| Number    | rowGroupIndex | -1 | |
+| String    | styleClass | | Column style Classes. |
+| Boolean   | visible | true | If the column is visible or not. |
+| Number    | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
+| Number    | minWidth | | Set the column's minimum width. |
+| Number    | maxWidth | | Set the column's maximum width. |
+| Boolean   | enableRowGroup | true | Allow the user to group or ungroup the column. |
+| Number    | rowGroupIndex | -1 | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. Set the rowGroupIndex to -1 when the column is not used as group criteria. |
 | Boolean   | enablePivot | false | |
 | Number    | pivotIndex | -1 | |
 | String    | aggFunc | "" | |
 | Boolean   | enableFilter | false | |
-| Boolean   | enableSort | true | |
-| Boolean   | enableResize | true | |
-| Boolean   | enableToolPanel | true | |
-| Boolean   | autoResize | true | |
+| Boolean   | enableSort | true | If the column can be sorted. |
+| Boolean   | enableResize | true | If the column can be resized. |
+| Boolean   | enableToolPanel | true | If the column should be visible in the tool panel. |
+| Boolean   | autoResize | true | If the column should auto resize when the table's width is changing. |
 | String    | cellStyleClassFunc | | |
 | String    | cellRendererFunc | | |
 | String    | format | | |
 | String    | formatType | TEXT | |
-| String    | id | | |
+| String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
