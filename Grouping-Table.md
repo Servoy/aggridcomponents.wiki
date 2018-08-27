@@ -93,7 +93,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 
 | Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| DataProvider    |            |  | The dataprovider of the column. |
+| DataProvider    | dataprovider |  | The dataprovider of the column. |
 | Boolean         | enableRowGroup | true  | Allow the user to group or ungroup the column. |
 | String          | format |  | The format to be use for the dataprovider. |
 | String          | headerStyleClass     |  | The column's header style Classes. |
@@ -103,10 +103,18 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | styleClass      | ag-fresh | Table style Classes. |
 | DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. |
 | Valuelist       | valuelist | true | Valuelist to resolve the dataprovider realValue into the displayValue. |
-| Boolean         | visible | true | if the table is visible or not. |
+| Boolean         | visible | true | If the column is visible or not. |
 | Number          | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
-| Number          | minWidth | | Set the column's minimum width.
-| Number          | maxWidth | | Set the column's maximum width.
+| Number          | minWidth | | Set the column's minimum width. |
+| Number          | maxWidth | | Set the column's maximum width. |
+| Boolean         | enableSort | true | If the column can be sorted. |
+| Boolean         | enabledResize | true | If the column can be resized. |
+| Boolean         | enableToolPanel | true | If the column should be visible in the tool panel. |
+| Boolean         | autoResize | true | If the column should auto resize when the table's width is changing. |
+| String          | editType | NONE | Type of editing used for that column. Can be one of the followings:
+NONE, TEXTFIELD, DATEPICKER, COMBOBOX, TYPEAHEAD. |
+| String          | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
+| Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 
 # Grouping Table Properties
 
