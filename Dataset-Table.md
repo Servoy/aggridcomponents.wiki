@@ -59,3 +59,14 @@
 | ToolPanelConfig| toolPanelConfig | | Tool panel configuration options. |
 | Map            | gridOptions | | Map where additional grid properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-properties/ ). |
 | Map            | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
+
+
+# Dataset Table Events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onRowSelected | rowData:Object, selected:Boolean, event:JSEvent |  | Event executed when the user selects a row. |
+| onCellClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent |  | Event executed when the mouse is clicked on a row/cell. |
+| onCellDoubleClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent | | Event executed when the mouse is double clicked on a row/cell. |
+| onColumnStateChanged | columnState:String | | Called when the columns state is changed. |
+| onLazyLoadingGetRows | startRow:Number, endRow:Number, rowGroupCols:columnVO[], valueCols:columnVO[], pivotCols:columnVO[], pivotMode:Boolean, groupKeys:String[], filterModels:filterModelVO[], sortModels:sortModelVO[] | | Called when lazy loading is used, and new rows are requested to display. |
