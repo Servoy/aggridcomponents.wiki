@@ -1,4 +1,4 @@
-Grouping Table is a **read-only** table providing advanced functionalities such as row grouping.
+Grouping Table is a table providing advanced functionalities such as row grouping.
 
 This table component is designed to work with large data, potentially infinite, since data is loaded lazily into the table even when grouped; group nodes are loaded lazily with incremental scrolling and children of groups are loaded only when the nodes are expanded; also children of groups are loaded incrementally with scrolling.
 
@@ -18,7 +18,7 @@ This table component is designed to work with large data, potentially infinite, 
 
 # Features
 
-The table fetch data from a foundset; as common table components it can be bound to the form's foundset, to a related foundset, to a separate foundset or to a named foundset. It has typical table features, (fixed) table header, formats, styling, column resize, column sort, valuelist support (for translating a real value to a display value). The model and API can be seen in Servoy Developer.
+The table fetch data from a foundset; as common table components it can be bound to the form's foundset, to a related foundset, to a separate foundset or to a named foundset. It has typical table features, (fixed) table header, formats, styling, cell editing, column resize, column move, column sort, valuelist support (for translating a real value to a display value). The model and API can be seen in Servoy Developer.
 
 The table can be grouped on any foundset's dataprovider or related dataprovider by setting the _rowGroupIndex_ in the column's properties. The grouped columns can be configured at design time and the user can change grouping criteria at runtime if enableRowGroup is true.
  
@@ -31,9 +31,6 @@ When there are no groups it behaves like a common readOnly table, however it has
 Currently the table doesn't support the following features
 
 - The grouping cannot be performed if the foundset has multiple primary keys. A single primary key is required.
-- Columns definition is fixed at design time and cannot be changed at runtime; the user can use the built in column menu to change grouping criteria, grouping and ungrouping columns (if allowed by design).
-- The user cannot use the keyboard to navigate the table rows.
-- The user cannot change the columns position with drag&drop.
 - The table doesn't support paging but only infinite scrolling.
 
 At Servoy we are aware of the importance of these features and our intention is to integrate relevant features during the next releases of the grouping table component.
