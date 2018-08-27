@@ -43,19 +43,19 @@
 | Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | Column         | columns           |  | List all columns to be used in table as dataprovider. |
-| Number         | responsiveHeight | 300 | |
-| Number         | rowHeight | 25 | |
+| Number         | responsiveHeight | 300 | Table's height to be set in a responsive form. |
+| Number         | rowHeight | 25 | The height in pixels of the table's rows. |
 | String         | rowStyleClassFunc | | |
-| String         | styleClass | ag-bootstrap | |
-| Boolean        | visible | | |
-| Boolean        | enableColumnResize | true | |
-| Boolean        | enableSorting | true | |
+| String         | styleClass | ag-bootstrap | Table style Classes. |
+| Boolean        | visible | true | If the table is visible or not. |
+| Boolean        | enableColumnResize | true | Allow the user to resize columns. |
+| Boolean        | enableSorting | true | Enable column sorting by clickin on the column's header. |
 | Boolean        | pivotMode | false | |
-| IconConfig     | iconConfig | | |
+| IconConfig     | iconConfig | | Icons configuration options. |
 | String         | groupStyleClass | | |
 | Boolean        | useLazyLoading | false | |
 | Boolean        | multiSelect | false | |
 | Number         | headerHeight | 33 | |
-| ToolPanelConfig| toolPanelConfig | | |
-| Map            | gridOptions | | |
-| Map            | localeText | | |
+| ToolPanelConfig| toolPanelConfig | | Tool panel configuration options. |
+| Map            | gridOptions | | Map where additional grid properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-properties/ ). |
+| Map            | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
