@@ -38,7 +38,7 @@
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 
 
-# Grouping Table Properties
+# Dataset Table Properties
 
 | Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
