@@ -91,7 +91,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 
 # Column
 
-| Property   | Type          | Default       | Description
+| Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | DataProvider    |            |  | The dataprovider of the column. |
 | Boolean         | enableRowGroup | true  | Allow the user to group or ungroup the column. |
@@ -105,10 +105,12 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Valuelist       | valuelist | true | Valuelist to resolve the dataprovider realValue into the displayValue. |
 | Boolean         | visible | true | if the table is visible or not. |
 | Number          | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
+| Number          | minWidth | | Set the column's minimum width.
+| Number          | maxWidth | | Set the column's maximum width.
 
 # Grouping Table Properties
 
-| Property   | Type          | Default       | Description
+| Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | Column         | columns           |  | List all columns to be used in table as dataprovider. |
 | Boolean         | enableColumnResize | true | Allow the user to resize columns. |
