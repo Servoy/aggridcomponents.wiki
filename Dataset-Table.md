@@ -70,3 +70,19 @@
 | onCellDoubleClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent | | Event executed when the mouse is double clicked on a row/cell. |
 | onColumnStateChanged | columnState:String | | Called when the columns state is changed. |
 | onLazyLoadingGetRows | startRow:Number, endRow:Number, rowGroupCols:columnVO[], valueCols:columnVO[], pivotCols:columnVO[], pivotMode:Boolean, groupKeys:String[], filterModels:filterModelVO[], sortModels:sortModelVO[] | | Called when lazy loading is used, and new rows are requested to display. |
+
+
+# Dataset Table API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| renderData | dataset:Dataset |  |  |
+| newColumn | id:String, index:Number | Column | |
+| deleteColumn | id:String | | |
+| getColumn | id:String, forChange:Boolean | Column | |
+| getAllColumns | | Column[] | |
+| exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | |
+| getColumnState | | String | |
+| getSelectedRows | | Object[] | |
+| restoreColumnState | columnState:String | Boolean | |
+| appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | |
