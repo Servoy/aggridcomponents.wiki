@@ -5,7 +5,7 @@
 - [Dataset Table Events](#dataset-table-events)
 - [Dataset Table API](#dataset-table-api)
 
-#Features
+# Features
 
 # Column
 
@@ -36,3 +36,26 @@
 | String    | format | | |
 | String    | formatType | TEXT | |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
+
+
+# Grouping Table Properties
+
+| Type   | Property          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| Column         | columns           |  | List all columns to be used in table as dataprovider. |
+| Number         | responsiveHeight | 300 | |
+| Number         | rowHeight | 25 | |
+| String         | rowStyleClassFunc | | |
+| String         | styleClass | ag-bootstrap | |
+| Boolean        | visible | | |
+| Boolean        | enableColumnResize | true | |
+| Boolean        | enableSorting | true | |
+| Boolean        | pivotMode | false | |
+| IconConfig     | iconConfig | | |
+| String         | groupStyleClass | | |
+| Boolean        | useLazyLoading | false | |
+| Boolean        | multiSelect | false | |
+| Number         | headerHeight | 33 | |
+| ToolPanelConfig| toolPanelConfig | | |
+| Map            | gridOptions | | |
+| Map            | localeText | | |
