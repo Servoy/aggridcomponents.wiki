@@ -23,7 +23,7 @@
 | Number    | maxWidth | | Set the column's maximum width. |
 | Boolean   | enableRowGroup | true | Allow the user to group or ungroup the column. |
 | Number    | rowGroupIndex | -1 | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. Set the rowGroupIndex to -1 when the column is not used as group criteria. |
-| Boolean   | enablePivot | false | Pivoting allows you to take a columns values and turn them into columns. |
+| Boolean   | enablePivot | false | If the column can be used as pivot. |
 | Number    | pivotIndex | -1 | Set this in columns you want to pivot by. If only pivoting by one column, set this to any number (eg 0). If pivoting by multiple columns, set this to where you want this column to be in the order of pivots (eg 0 for first, 1 for second, and so on). |
 | String    | aggFunc | "" | Name of function to use for aggregation. One of [sum,min,max,first,last]. |
 | Boolean   | enableFilter | false | If text based filter should be visible. |
@@ -45,17 +45,17 @@
 | Column         | columns           |  | List all columns to be used in table as dataprovider. |
 | Number         | responsiveHeight | 300 | Table's height to be set in a responsive form. |
 | Number         | rowHeight | 25 | The height in pixels of the table's rows. |
-| String         | rowStyleClassFunc | | |
+| String         | rowStyleClassFunc | | Function to add style class to row. Ex.: (function (idx, data, field, value, e) { return 'myStyle' }). |
 | String         | styleClass | ag-bootstrap | Table style Classes. |
 | Boolean        | visible | true | If the table is visible or not. |
 | Boolean        | enableColumnResize | true | Allow the user to resize columns. |
 | Boolean        | enableSorting | true | Enable column sorting by clickin on the column's header. |
-| Boolean        | pivotMode | false | |
+| Boolean        | pivotMode | false | Pivoting allows you to take a columns values and turn them into columns. |
 | IconConfig     | iconConfig | | Icons configuration options. |
-| String         | groupStyleClass | | |
-| Boolean        | useLazyLoading | false | |
-| Boolean        | multiSelect | false | |
-| Number         | headerHeight | 33 | |
+| String         | groupStyleClass | | Grouped column style Classes. |
+| Boolean        | useLazyLoading | false | If lazy loading should be used. |
+| Boolean        | multiSelect | false | If multiselect can be used. |
+| Number         | headerHeight | 33 | Height of the table header. |
 | ToolPanelConfig| toolPanelConfig | | Tool panel configuration options. |
 | Map            | gridOptions | | Map where additional grid properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-properties/ ). |
 | Map            | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
