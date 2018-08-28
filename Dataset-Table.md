@@ -11,11 +11,11 @@
 
 | Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| String    | headerGroup |  |  |
-| String    | headerGroupStyleClass | | |
+| String    | headerGroup |  | Header group, that this column will be part of. |
+| String    | headerGroupStyleClass | | Header group style Class |
 | String    | headerTitle | | The column's header text. |
 | String    | headerStyleClass | | The column's header style Classes. |
-| String    | dataprovider | | |
+| String    | dataprovider | | Name of the column from the dataset used to display data for this column. |
 | String    | styleClass | | Column style Classes. |
 | Boolean   | visible | true | If the column is visible or not. |
 | Number    | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
@@ -23,10 +23,10 @@
 | Number    | maxWidth | | Set the column's maximum width. |
 | Boolean   | enableRowGroup | true | Allow the user to group or ungroup the column. |
 | Number    | rowGroupIndex | -1 | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. Set the rowGroupIndex to -1 when the column is not used as group criteria. |
-| Boolean   | enablePivot | false | |
-| Number    | pivotIndex | -1 | |
-| String    | aggFunc | "" | |
-| Boolean   | enableFilter | false | |
+| Boolean   | enablePivot | false | Pivoting allows you to take a columns values and turn them into columns. |
+| Number    | pivotIndex | -1 | Set this in columns you want to pivot by. If only pivoting by one column, set this to any number (eg 0). If pivoting by multiple columns, set this to where you want this column to be in the order of pivots (eg 0 for first, 1 for second, and so on). |
+| String    | aggFunc | "" | Name of function to use for aggregation. One of [sum,min,max,first,last]. |
+| Boolean   | enableFilter | false | If text based filter should be visible. |
 | Boolean   | enableSort | true | If the column can be sorted. |
 | Boolean   | enableResize | true | If the column can be resized. |
 | Boolean   | enableToolPanel | true | If the column should be visible in the tool panel. |
