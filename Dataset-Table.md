@@ -1,11 +1,19 @@
+Dataset Table is a table providing advanced functionalities such as row grouping and pivoting. Unlike the grouping table, that gets its data from foundsets, the dataset table gets its initial data from a dataset.
+
 # Table of contents
-- [Features](#features)
+- [Quick start](#quick-start)
 - [Column](#column)
 - [Dataset Table Properties](#dataset-table-properties)
 - [Dataset Table Events](#dataset-table-events)
 - [Dataset Table API](#dataset-table-api)
 
-# Features
+# Quick start
+In order to fill the data to the table, renderData should be called, with a dataset, that should have columns defined. The name of the columns from the dataset will be used to match the defined columns on the table, based on the column's dataprovider.
+
+`function onShow(firstShow, event) {
+	var ds = databaseManager.convertToDataSet(foundset, ['orderid', 'shipcountry', 'orderdate']);
+	elements.datasettable.renderData(ds);
+}`
 
 # Column
 
