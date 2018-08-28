@@ -15,9 +15,31 @@ function onShow(firstShow, event) {
 	elements.datasettable.renderData(ds);
 }
 ```
+### Lazy loading
+
 If lazy loading is enabled, when new rows are requested by the table, onLazyLoadingGetRows will be called, where
-after you get the new data, you must call appendLazyRequestData, that will push the new rows to the table. The second argument of appendLazyRequestData, lastRowIndex, is a number that tells the table component how many rows are on the server; when all rows are in the table, the number of rows from the table is equals with lastRowIndex
+after you get the new data, you must call appendLazyRequestData, that will push the new rows to the table. The second argument of appendLazyRequestData, lastRowIndex, is a number that tells the table component how many rows are on the server; when all rows are in the table, the number of rows from the table is equal with lastRowIndex,
 lazy loading will stop, onLazyLoadingGetRows won't be called anymore.
+```
+function onLazyLoadingGetRows(startRow, endRow, rowGroupCols, valueCols, pivotCols, pivotMode, groupKeys, filterModels, sortModels) {
+...
+dataset = databaseManager.getDataSetByQuery("example_data", sql, params, size);
+var col = dataset.getColumnNames();
+for (i = 0; i < col.length; i++) {
+dataset.setColumnName(i + 1, col[i].toLowerCase());
+}
+// check if there is next row
+params[params.length - 1] = endRow + 1;
+var nextRow = databaseManager.getDataSetByQuery("example_data", sql, params, 1);
+var lastRowIndex = -1;
+if (nextRow.getMaxRowIndex() == 0) {
+lastRowIndex = startRow + dataset.getMaxRowIndex();
+}
+
+elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
+}
+```
+
 
 # Column
 
