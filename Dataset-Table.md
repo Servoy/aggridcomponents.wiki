@@ -9,11 +9,15 @@ Dataset Table is a table providing advanced functionalities such as row grouping
 
 # Quick start
 In order to fill data to the table, renderData should be called, with a dataset, that should have columns defined. The name of the columns from the dataset will be used to match the defined columns on the table, based on the column's dataprovider.
-
-`function onShow(firstShow, event) {`
-`	var ds = databaseManager.convertToDataSet(foundset, ['orderid', 'shipcountry', 'orderdate']);`
-`	elements.datasettable.renderData(ds);`
-`}`
+```
+function onShow(firstShow, event) {
+	var ds = databaseManager.convertToDataSet(foundset, ['orderid', 'shipcountry', 'orderdate']);
+	elements.datasettable.renderData(ds);
+}
+```
+If lazy loading is enabled, when new rows are requested by the table, onLazyLoadingGetRows will be called, where
+after you get the new data, you must call appendLazyRequestData, that will push the new rows to the table. The second argument of appendLazyRequestData, lastRowIndex, is a number that tells the table component how many rows are on the server; when all rows are in the table, the number of rows from the table is equals with lastRowIndex
+lazy loading will stop, onLazyLoadingGetRows won't be called anymore.
 
 # Column
 
