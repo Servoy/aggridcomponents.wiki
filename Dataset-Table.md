@@ -76,13 +76,13 @@
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| renderData | dataset:Dataset |  |  |
-| newColumn | id:String, index:Number | Column | |
-| deleteColumn | id:String | | |
-| getColumn | id:String, forChange:Boolean | Column | |
-| getAllColumns | | Column[] | |
-| exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | |
-| getColumnState | | String | |
-| getSelectedRows | | Object[] | |
-| restoreColumnState | columnState:String | Boolean | |
-| appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | |
+| renderData | dataset:Dataset |  | Used to set the data of the table. |
+| newColumn | id:String, index:Number | Column | Creates a new column. |
+| deleteColumn | id:String | | Deletes column with id. |
+| getColumn | id:String, forChange:Boolean | Column | Gets column with id, if forChange is true, the returned column's properties can be changed. |
+| getAllColumns | | Column[] | Returns all the columns. |
+| exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | Triggers a file download with the exported data in excel format. |
+| getColumnState | | String | Returns a json object as string with the current state of the columns. |
+| getSelectedRows | | Object[] | Returns the selected rows. |
+| restoreColumnState | columnState:String | Boolean | Restore column state from json string columnState. |
+| appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | Used inside onLazyLoadingGetRows, to append new rows to the table. |
