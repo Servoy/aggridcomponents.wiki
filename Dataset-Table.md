@@ -31,10 +31,10 @@
 | Boolean   | enableResize | true | If the column can be resized. |
 | Boolean   | enableToolPanel | true | If the column should be visible in the tool panel. |
 | Boolean   | autoResize | true | If the column should auto resize when the table's width is changing. |
-| String    | cellStyleClassFunc | | |
-| String    | cellRendererFunc | | |
-| String    | format | | |
-| String    | formatType | TEXT | |
+| String    | cellStyleClassFunc | | Function to add style class to cell. Ex.: (function (idx, data, field, value, e) { return 'myStyle' }). |
+| String    | cellRendererFunc | | Function to change the cell rendering. Ex.: (function (idx, data, field, value, e) { return '<span>' + value + '</span>' }). |
+| String    | format | | Format string as used in Servoy, for the type set in formatType. |
+| String    | formatType | TEXT | Type of data the format is applied on ( one of [TEXT, NUMBER, DATETIME] ). |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 
 
