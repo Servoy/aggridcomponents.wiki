@@ -1,4 +1,4 @@
-Dataset Table is a table providing advanced functionalities such as row grouping and pivoting. Unlike the grouping table, that gets its data from foundsets, the dataset table gets its initial data from a dataset.
+Dataset Table is a table providing advanced functionalities such as row grouping and pivoting. Unlike the grouping table, that gets its data from foundsets, the dataset table gets its data from a dataset.
 
 # Table of contents
 - [Quick start](#quick-start)
