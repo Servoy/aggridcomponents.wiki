@@ -151,7 +151,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onCelldoubleClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user double clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 | onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 | onColumnStateChanged | columnState:String | | Event executed when the state of columns is changed, like position, width, visibility. |
-| onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Based on the return value, the edit is canceled (false), or accepted (true) and set in the foundset. |
+| onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | | Event executed when the value of a cell is changed by editing. |
 
 # Grouping Table API
 
