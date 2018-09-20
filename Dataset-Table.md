@@ -104,6 +104,7 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | onCellDoubleClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent | | Event executed when the mouse is double clicked on a row/cell. |
 | onColumnStateChanged | columnState:String | | Called when the columns state is changed. |
 | onLazyLoadingGetRows | startRow:Number, endRow:Number, rowGroupCols:columnVO[], valueCols:columnVO[], pivotCols:columnVO[], pivotMode:Boolean, groupKeys:String[], filterModels:filterModelVO[], sortModels:sortModelVO[] | | Called when lazy loading is used, and new rows are requested to display. |
+| onReady | | | Event executed when the table is ready to be shown. |
 
 
 # Dataset Table API
