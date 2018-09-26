@@ -111,6 +111,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | enabledResize | true | If the column can be resized. |
 | Boolean         | enableToolPanel | true | If the column should be visible in the tool panel. |
 | Boolean         | autoResize | true | If the column should auto resize when the table's width is changing. |
+| DataProvider    | isEditableDataprovider | | Use a Servoy calculation as isEditableDataprovider to set edit state conditionally to the table cell. The calculation should return non-zero number to be editable. |
 | String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, COMBOBOX, TYPEAHEAD. |
 | String          | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
