@@ -1,4 +1,4 @@
-Grouping Table is a table providing advanced functionalities such as row grouping.
+Data Grid is a table providing advanced functionalities such as row grouping for the given foundset.
 
 This table component is designed to work with large data, potentially infinite, since data is loaded lazily into the table even when grouped; group nodes are loaded lazily with incremental scrolling and children of groups are loaded only when the nodes are expanded; also children of groups are loaded incrementally with scrolling.
 
