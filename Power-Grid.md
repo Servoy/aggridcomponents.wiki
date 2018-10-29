@@ -93,6 +93,7 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | ToolPanelConfig| toolPanelConfig | | Tool panel configuration options. |
 | Map            | gridOptions | | Map where additional grid properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-properties/ ). |
 | Map            | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
+| String         | groupRowRendererFunc | | Function to customize group row rendering when gridOptions.groupUseEntireRow is set to true. Ex.: (function groupRowInnerRenderer(params) { var label = params.node.key; if(params.node.aggData) { label += ' ['; for(var agg in params.node.aggData) { var column = gridOptions.columnApi.getColumn(agg); label += column.aggFunc + '(' + agg + '): ' + params.node.aggData[agg] + ', ';}; label = label.substring(0, label.length - 2) + '] ';}; return label;}). |
 
 
 # Dataset Table Events
