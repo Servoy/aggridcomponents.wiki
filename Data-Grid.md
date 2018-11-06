@@ -64,6 +64,9 @@ The table is configurable from *Properties View* - in Developer. In the future m
 
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
+Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element (see more on flex-layout [here](https://github.com/Servoy/12grid/wiki/Flexbox-Layout)).
+Used with other containers than flex-content layout in order to grow the table to 100% height, the parent element must have a known height. 
+
 # Styling Grouping Table
 
 There are several CSS class selectors you can use for fine-grained styling of the grouping table component.
@@ -132,7 +135,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | iconSortUnSort     | | Font Icon used when a column is not sorted. |
 | String          | iconRefreshData| glyphicon glyphicon-refresh | Font Icon for the refresh data action. |
 | JSFoundset      | myFoundset | The form's foundset | The foundset where data are fetched from. |
-| Number          | responsiveHeight | 300 | Table's height to be set in a responsive form. |
+| Number          | responsiveHeight | 300 | Table's height to be set in a responsive form. When responsiveHeight is set to 0, the table will use 100% height of the parent container. |
 | Number          | rowHeight | 25 | The height in pixels of the table's rows. |
 | DataProvider    | rowStyleClassDataprovider | | Use dataSource calculation as rowStyleClassDataprovider to set styleClass conditionally to rows. The calculation should return the class name (or names) to be applied to the row. |
 | String          | styleClass      |  | Table style Classes. |
