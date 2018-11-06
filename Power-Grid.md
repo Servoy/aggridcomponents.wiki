@@ -15,6 +15,13 @@ function onShow(firstShow, event) {
 	elements.datasettable.renderData(ds);
 }
 ```
+### Grid Height in Responsive Form
+
+It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
+
+Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element (see more on flex-layout [here](https://github.com/Servoy/12grid/wiki/Flexbox-Layout)).
+Used with other containers than flex-content layout in order to grow the table to 100% height, the parent element must have a known height.
+
 ### Lazy loading
 
 If lazy loading is enabled, when new rows are requested by the table, onLazyLoadingGetRows will be called, where
@@ -77,7 +84,7 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | Type   | Property          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | Column         | columns           |  | List all columns to be used in table as dataprovider. |
-| Number         | responsiveHeight | 300 | Table's height to be set in a responsive form. |
+| Number         | responsiveHeight | 300 | Table's height to be set in a responsive form. When responsiveHeight is set to 0, the table will use 100% height of the parent container. |
 | Number         | rowHeight | 25 | The height in pixels of the table's rows. |
 | String         | rowStyleClassFunc | | Function to add style class to row. Ex.: (function (idx, data, field, value, e) { return 'myStyle' }). |
 | String         | styleClass | ag-bootstrap | Table style Classes. |
