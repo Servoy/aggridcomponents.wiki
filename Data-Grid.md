@@ -62,6 +62,8 @@ Please note that the foundsetIndex param of the onCellClickEvent will always be 
 
 The table is configurable from *Properties View* - in Developer. In the future more properties will be configurable at runtime via scripting.
 
+### Grid Height in Responsive Form
+
 It can be used both in responsive forms and absolute forms. If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
 Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element (see more on flex-layout [here](https://github.com/Servoy/12grid/wiki/Flexbox-Layout)).
