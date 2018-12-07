@@ -127,5 +127,5 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | Triggers a file download with the exported data in excel format. |
 | getColumnState | | String | Returns a json object as string with the current state of the columns. |
 | getSelectedRows | | Object[] | Returns the selected rows. |
-| restoreColumnState | columnState:String | Boolean | Restore column state from json string columnState. |
+| restoreColumnState | columnState:String | | Restore column state from json string columnState. |
 | appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | Used inside onLazyLoadingGetRows, to append new rows to the table. |
