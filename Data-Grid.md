@@ -175,3 +175,4 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | removeAllColumns | | Boolean | Removes all columns. Returns whatever the remove was successfully. |
 | getGroupedSelection | | Record[] | Returns the selected records in grouping mode. | 
 | editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based)
+| scrollToSelection | | | Scroll to selected row. |
