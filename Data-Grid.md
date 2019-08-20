@@ -37,6 +37,9 @@ At Servoy we are aware of the importance of these features and our intention is 
 
 ### Data changes and Data broadcast
 
+**IMPORTANT !** Data Grid uses the foundset PK as row identifier; If you change the PK after the row is rendered
+you need to call refreshData in order for the Data Grid to have the correct row identifier.
+
 When the table is showing plain rows without grouped columns it updates spontaneously it’s rows at any data change which affect the rows visible in the table viewport; as common tables in Servoy the table component receive foundset updates which may be originated from a foundset update within the client itself or from a data broadcast update; it always presents the latest data to the user when the columns are not grouped. 
 
 This is not the case when the table is grouping one ore more columns; a data update may affect how the group are displayed; a new group node or sub-node may be created or even removed after a data update. Adding and removing groups on the fly will result on a bad user experience therefore the table component doesn’t react proactively to data updates. 
