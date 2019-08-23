@@ -168,7 +168,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | notifyDataChange |  |  |  Notify the component about a data change. Makes the component aware of a data change. Call this method when you are aware of a relevant data change in the foundset which may affect data grouping (e.g. group node created or removed). Highlight the refresh action button to indicate to the user new data is available. |
 | refreshData| |  | Force a full refresh of the data. **WARNING!** be aware that calling this API results in bad user experience since all group nodes will be collapsed instantaneously.  |
 | getColumnState | | String | Returns a json object as string with the current state of the columns. |
-| restoreColumnState | columnState:String, onError:Function | | Restore column state from json string columnState. |
+| restoreColumnState | columnState:String, onError:Function, columns:Boolean, filter:Boolean, sort:Boolean | | * Restore columns state to a previously save one, using getColumnState. If no argument is used, it restores the columns to designe time state. If the columns from columnState does not match with the columns of the component, no restore will be done. The optional boolean arguments: columns, filter, sort can be used to specify what to restore, the columns size/position/visibility (default true), the filter state (default false), the sort state (default false). |
 | getColumnsCount | | Number | Returns the number of columns. |
 | newColumn | dataprovider:String, index:Number | Column | Creates a new column. |
 | removeColumn | index:Number | Boolean | Removes column at specified index. Returns whatever the remove was successfully. |
