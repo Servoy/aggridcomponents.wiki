@@ -77,6 +77,7 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | String    | format | | Format string as used in Servoy, for the type set in formatType. |
 | String    | formatType | TEXT | Type of data the format is applied on ( one of [TEXT, NUMBER, DATETIME] ). |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
+| Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 
 
 # Dataset Table Properties
