@@ -176,4 +176,4 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | getGroupedSelection | | Record[] | Returns the selected records in grouping mode. | 
 | editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based)
 | scrollToSelection | | | Scroll to selected row. |
-| setReadOnly | readonly:Boolean, columnids:Array<String>| | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
+| setReadOnly | readonly:Boolean, columnids:String[] | | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
