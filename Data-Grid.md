@@ -159,7 +159,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 | onColumnStateChanged | columnState:String | | Event executed when the state of columns is changed, like position, width, visibility. |
 | onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
-| onReady | readonly:Boolean, columnids:Array<String>| | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
+| onReady | | | Event executed when the table is ready to be shown. |
 
 # Grouping Table API
 
@@ -176,4 +176,4 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | getGroupedSelection | | Record[] | Returns the selected records in grouping mode. | 
 | editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based)
 | scrollToSelection | | | Scroll to selected row. |
-| setReadOnly | 
+| setReadOnly | readonly:Boolean, columnids:Array<String>| | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
