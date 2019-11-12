@@ -56,7 +56,9 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | String    | headerGroupStyleClass | | Header group style Class |
 | String    | headerTitle | | The column's header text. |
 | String    | headerStyleClass | | The column's header style Classes. |
+| String    | headerTooltip | | The column's header tooltip. |
 | String    | dataprovider | | Name of the column from the dataset used to display data for this column. |
+| String    | tooltip | | Name of the column from the dataset used to display tooltips for this column. |
 | String    | styleClass | | Column style Classes. |
 | Boolean   | visible | true | If the column is visible or not. |
 | Number    | width | 0 | Set the column's width. Auto-size itself when the width is 0. |
