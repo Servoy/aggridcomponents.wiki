@@ -150,6 +150,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | IconConfig      | iconConfig | | Icons configuration options. |
 | Map             | gridOptions | | Map where additional grid properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-properties/ ).
 | Map             | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
+| MainMenuItemsConfig | mainMenuItemsConfig | | Main menu items configuration options. |
 
 # Grouping Table Events
 
