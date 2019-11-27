@@ -118,7 +118,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | enableToolPanel | true | If the column should be visible in the tool panel. |
 | Boolean         | autoResize | true | If the column should auto resize when the table's width is changing. |
 | DataProvider    | isEditableDataprovider | | Use a Servoy calculation as isEditableDataprovider to set edit state conditionally to the table cell. The calculation should return non-zero number to be editable. |
-| String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, COMBOBOX, TYPEAHEAD. |
+| String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, COMBOBOX, TYPEAHEAD, FORM. |
+| Form    | editForm | | Form used as custom editor. |
 | String          | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 | DataProvider    | tooltip | | Tooltip used for cells. |
@@ -162,6 +163,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onColumnStateChanged | columnState:String | | Event executed when the state of columns is changed, like position, width, visibility. |
 | onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
 | onReady | | | Event executed when the table is ready to be shown. |
+| onColumnFormEditStarted | foundsetIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
+
 
 # Grouping Table API
 
@@ -177,5 +180,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | removeAllColumns | | Boolean | Removes all columns. Returns whatever the remove was successfully. |
 | getGroupedSelection | | Record[] | Returns the selected records in grouping mode. | 
 | editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based)
+| stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
 | scrollToSelection | | | Scroll to selected row. |
 | setReadOnly | readonly:Boolean, columnids:String[] | | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
+| setFormEditorValue | value:Object | |  Set the currently opened form editor value. |
