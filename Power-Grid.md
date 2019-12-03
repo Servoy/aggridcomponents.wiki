@@ -22,6 +22,39 @@ It can be used both in responsive forms and absolute forms. If used in responsiv
 Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element (see more on flex-layout [here](https://github.com/Servoy/12grid/wiki/Flexbox-Layout)).
 Used with other containers than flex-content layout in order to grow the table to 100% height, the parent element must have a known height.
 
+### Dynamic row rendering
+
+Is it possible to dynamically render and style the rows depending on their content using the Power Grid *Func properties such as rowStyleClassFunc, groupRowRendererFunc table properties and the column's properties cellRendererFunc, cellStyleClassFunc. A common use case is to color a cell or a whole row differently depending of the row data.
+
+The *Func in Power Grid are functions defined as String and evaluated client-side (in the Browser itself) by the Power Grid allowing to customize rows dinamically; 
+
+Example for the column's cellStyleClassFunc; a different styleClass is returned depending on the columnData.
+```
+function cellStyleClassFuncStatusColor(rowIndex, rowData, field, columnData, event) {
+   if (!columnData) {
+      return "";
+   }
+   if (columnData) {
+      switch (columnData) {
+      case "New Order":
+         return "label-tag text-info";
+         break;
+      case "Completed":
+         return "label-tag text-success";
+         break;
+      case "Planned":
+         return "label-tag text-info";
+         break;
+      default:
+         break;
+      }
+   }
+   return "label-tag text-info";
+})
+
+```
+Note that such function will fully run in the browser therefore won't have access to any Servoy API or object; all the logic should be implemented based on the given parameters (index, rowData and columnData for column's *Func)
+
 ### Lazy loading
 
 If lazy loading is enabled, when new rows are requested by the table, onLazyLoadingGetRows will be called, where
