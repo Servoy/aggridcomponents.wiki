@@ -165,6 +165,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
 | onReady | | | Event executed when the table is ready to be shown. |
 | onColumnFormEditStarted | foundsetIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
+| onSort | columnIndex:Number, sort:String | | Event executed when sort has changed.|
 
 
 # Grouping Table API
