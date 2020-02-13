@@ -69,6 +69,13 @@ It can be used both in responsive forms and absolute forms. If used in responsiv
 Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element (see more on flex-layout [here](https://github.com/Servoy/12grid/wiki/Flexbox-Layout)).
 Used with other containers than flex-content layout in order to grow the table to 100% height, the parent element must have a known height. 
 
+### Using custom cell editor
+
+It is possible to use a form as a custom editor, by setting the 'editType' of a column to 'FORM' and 'editForm'
+to the desired form. When a cell will enter edit mode, the form will be shown in a popup and the 'onColumnFormEditStarted' handler will be called; this is where you can setup the values displayed in the form.
+To update the edited cell value with the result of the form editor, the 'setFormEditorValue' api function should be used (ex. if you have a save/ok button in the editor, this is the function that you need to call to set the result of the editing). In order to stop the editing and close the form editor popup, the 'stopCellEditing' api should be used.
+
+
 # Styling Grouping Table
 
 There are several CSS class selectors you can use for fine-grained styling of the grouping table component.
