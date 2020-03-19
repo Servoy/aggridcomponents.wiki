@@ -193,3 +193,4 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | scrollToSelection | | | Scroll to selected row. |
 | setReadOnly | readonly:Boolean, columnids:String[] | | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
 | setFormEditorValue | value:Object | |  Set the currently opened form editor value. |
+| getColumnIndex | colId:String | Number |  Return the column index for the given column id. Can be used in combination with getColumnState to retrieve the column index for the column state with colId in the columnState object.
