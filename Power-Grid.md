@@ -80,6 +80,12 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 }
 ```
 
+### Using custom cell editor
+
+It is possible to use a form as a custom editor, by setting the 'editType' of a column to 'FORM' and 'editForm'
+to the desired form. When a cell will enter edit mode, the form will be shown in a popup and the 'onColumnFormEditStarted' handler will be called; this is where you can setup the values displayed in the form.
+To update the edited cell value with the result of the form editor, the 'setFormEditorValue' api function should be used (ex. if you have a save/ok button in the editor, this is the function that you need to call to set the result of the editing). In order to stop the editing and close the form editor popup, the 'stopCellEditing' api should be used.
+
 
 # Column
 
@@ -111,6 +117,8 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | String    | cellRendererFunc | | Function to change the cell rendering. Ex.: (function (idx, data, field, value, e) { return '<span>' + value + '</span>' }). |
 | String    | format | | Format string as used in Servoy, for the type set in formatType. |
 | String    | formatType | TEXT | Type of data the format is applied on ( one of [TEXT, NUMBER, DATETIME] ). |
+| String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, FORM. |
+| Form    | editForm | | Form used as custom editor. |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 
@@ -138,6 +146,7 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | Map            | localeText | | Map where locales of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-internationalisation/). As values, beside simple texts, you can also use i18n values defined in Servoy, like i18n:myi18nkey. |
 | String         | groupRowRendererFunc | | Function to customize group row rendering when gridOptions.groupUseEntireRow is set to true. Ex.: (function groupRowInnerRenderer(params) { var label = params.node.key; if(params.node.aggData) { label += ' ['; for(var agg in params.node.aggData) { var column = gridOptions.columnApi.getColumn(agg); label += column.aggFunc + '(' + agg + '): ' + params.node.aggData[agg] + ', ';}; label = label.substring(0, label.length - 2) + '] ';}; return label;}). |
 | MainMenuItemsConfig | mainMenuItemsConfig | | Main menu items configuration options. |
+| String          | arrowsUpDownMoveWhenEditing | NONE | Defines action on TEXTFIELD editor for up/down arrow keys. Can be one of the followings: NONE - editor's caret moves to start/end, NEXTCELL - starts editing the cell from the previos/next row, same column, if editable, else it just selects the row, NEXTEDITABLECELL - starts editing the cell from the first editable previous/next row, same column.
 
 # Dataset Table Events
 
@@ -147,8 +156,11 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | onCellClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent |  | Event executed when the mouse is clicked on a row/cell. |
 | onCellDoubleClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent | | Event executed when the mouse is double clicked on a row/cell. |
 | onColumnStateChanged | columnState:String | | Called when the columns state is changed. |
+| onColumnDataChange | rowIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
 | onLazyLoadingGetRows | startRow:Number, endRow:Number, rowGroupCols:columnVO[], valueCols:columnVO[], pivotCols:columnVO[], pivotMode:Boolean, groupKeys:String[], filterModels:filterModelVO[], sortModels:sortModelVO[] | | Called when lazy loading is used, and new rows are requested to display. |
 | onReady | | | Event executed when the table is ready to be shown. |
+| onColumnFormEditStarted | rowIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
+
 
 
 # Dataset Table API
@@ -165,3 +177,5 @@ elements.datasettable.appendLazyRequestData(dataset, lastRowIndex);
 | getSelectedRows | | Object[] | Returns the selected rows. |
 | restoreColumnState | columnState:String | | Restore column state from json string columnState. |
 | appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | Used inside onLazyLoadingGetRows, to append new rows to the table. |
+| editCellAt | rowindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'rowindex' is the row index of the editing cell (0-based), 'columnindex' is the column index in the model of the editing cell (0-based)
+| stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
