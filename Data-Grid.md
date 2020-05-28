@@ -174,7 +174,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onReady | | | Event executed when the table is ready to be shown. |
 | onColumnFormEditStarted | foundsetIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
 | onSort | columnIndexes:Number[], sorts:String[] | | Event executed when sort has changed.|
-
+| onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
 
 # Grouping Table API
 
@@ -195,3 +195,5 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | setReadOnly | readonly:Boolean, columnids:String[] | | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
 | setFormEditorValue | value:Object | |  Set the currently opened form editor value. |
 | getColumnIndex | colId:String | Number |  Return the column index for the given column id. Can be used in combination with getColumnState to retrieve the column index for the column state with colId in the columnState object.
+| getExpandedGroups | | groups:Object | Returns currently expanded groups as an object like {expandedGroupName1:{}, expandedGroupName2:{expandedSubGroupName2_1:{}, expandedSubGroupName2_2:{}}}
+| setExpandedGroups | groups:Object | | Sets expanded groups
