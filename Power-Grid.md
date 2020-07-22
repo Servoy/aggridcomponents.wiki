@@ -121,7 +121,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Form    | editForm | | Form used as custom editor. |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
-
+| Boolean   | exportDisplayValue | false | If exportData api should export the display value (with format applied) instead of the raw data of the dataset. |
 
 # Dataset Table Properties
 
