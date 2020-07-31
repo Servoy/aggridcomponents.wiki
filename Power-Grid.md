@@ -160,6 +160,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | onLazyLoadingGetRows | startRow:Number, endRow:Number, rowGroupCols:columnVO[], valueCols:columnVO[], pivotCols:columnVO[], pivotMode:Boolean, groupKeys:String[], filterModels:filterModelVO[], sortModels:sortModelVO[] | | Called when lazy loading is used, and new rows are requested to display. |
 | onReady | | | Event executed when the table is ready to be shown. |
 | onColumnFormEditStarted | rowIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
+| onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
 
 
 
@@ -179,3 +180,5 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | Used inside onLazyLoadingGetRows, to append new rows to the table. |
 | editCellAt | rowindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'rowindex' is the row index of the editing cell (0-based), 'columnindex' is the column index in the model of the editing cell (0-based)
 | stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
+| getExpandedGroups | | groups:Object | Returns currently expanded groups as an object like {expandedGroupName1:{}, expandedGroupName2:{expandedSubGroupName2_1:{}, expandedSubGroupName2_2:{}}}
+| setExpandedGroups | groups:Object | | Sets expanded groups
