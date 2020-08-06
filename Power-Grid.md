@@ -117,7 +117,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String    | cellRendererFunc | | Function to change the cell rendering. Ex.: (function (idx, data, field, value, e) { return '<span>' + value + '</span>' }). |
 | String    | format | | Format string as used in Servoy, for the type set in formatType. |
 | String    | formatType | TEXT | Type of data the format is applied on ( one of [TEXT, NUMBER, DATETIME] ). |
-| String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, FORM. |
+| String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, FORM, CHECKBOX. |
 | Form    | editForm | | Form used as custom editor. |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
