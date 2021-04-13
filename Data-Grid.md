@@ -170,7 +170,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onCelldoubleClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user double clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 | onCellRightClick | foundsetIndex:Number, columnIndex:Number, record:Object, event:JSEvent |  | Event executed when the user right clicks on a table cell. The foundsetIndex is always equal to -1 when the table is grouping columns. |
 | onColumnStateChanged | columnState:String | | Event executed when the state of columns is changed, like position, width, visibility. |
-| onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
+| onColumnDataChange | foundsetIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object, event:JSEvent, record:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
 | onReady | | | Event executed when the table is ready to be shown. |
 | onColumnFormEditStarted | foundsetIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
 | onSort | columnIndexes:Number[], sorts:String[] | | Event executed when sort has changed.|
