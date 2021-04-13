@@ -175,6 +175,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onColumnFormEditStarted | foundsetIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
 | onSort | columnIndexes:Number[], sorts:String[] | | Event executed when sort has changed.|
 | onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
+| onSelectedRowsChanged | | | Event executed when the row selection is changed. |
 
 # Grouping Table API
 
