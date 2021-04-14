@@ -112,6 +112,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | headerStyleClass     |  | The column's header style Classes. |
 | String          | headerTitle     |  | The column's header text. |
 | String          | headerTooltip|  | The column's header tooltip. |
+| String    | headerGroup |  | Header group, that this column will be part of. |
+| String    | headerGroupStyleClass | | Header group style Class |
 | Number          | rowGroupIndex  | -1 | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. Set the rowGroupIndex to -1 when the column is not used as group criteria.
 | String          | styleClass      | ag-fresh | Table style Classes. |
 | DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. |
