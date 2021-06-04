@@ -53,7 +53,8 @@ function cellStyleClassFuncStatusColor(rowIndex, rowData, field, columnData, eve
 })
 
 ```
-Note that such function will fully run in the browser therefore won't have access to any Servoy API or object; all the logic should be implemented based on the given parameters (index, rowData and columnData for column's *Func)
+Note that such function will fully run in the browser therefore won't have access to any Servoy API or object; all the logic should be implemented based on the given parameters (index, rowData and columnData for column's *Func).
+
 Warning: Code sent to the browser could be inlined, meaning any comments could interfere. It is recommended to avoid sending comments client-side.
 
 ### Lazy loading
