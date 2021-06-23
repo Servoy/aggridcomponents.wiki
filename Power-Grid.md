@@ -149,6 +149,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String         | groupRowRendererFunc | | Function to customize group row rendering when gridOptions.groupUseEntireRow is set to true. Ex.: (function groupRowInnerRenderer(params) { var label = params.node.key; if(params.node.aggData) { label += ' ['; for(var agg in params.node.aggData) { var column = gridOptions.columnApi.getColumn(agg); label += column.aggFunc + '(' + agg + '): ' + params.node.aggData[agg] + ', ';}; label = label.substring(0, label.length - 2) + '] ';}; return label;}). |
 | MainMenuItemsConfig | mainMenuItemsConfig | | Main menu items configuration options. |
 | String          | arrowsUpDownMoveWhenEditing | NONE | Defines action on TEXTFIELD editor for up/down arrow keys. Can be one of the followings: NONE - editor's caret moves to start/end, NEXTCELL - starts editing the cell from the previos/next row, same column, if editable, else it just selects the row, NEXTEDITABLECELL - starts editing the cell from the first editable previous/next row, same column.
+| Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
 
 # Dataset Table Events
 
