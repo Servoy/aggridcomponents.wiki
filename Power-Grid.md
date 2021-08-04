@@ -158,6 +158,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | onRowSelected | rowData:Object, selected:Boolean, event:JSEvent |  | Event executed when the user selects a row. |
 | onCellClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent |  | Event executed when the mouse is clicked on a row/cell. |
 | onCellDoubleClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent | | Event executed when the mouse is double clicked on a row/cell. |
+| onCellRightClick | rowData:Object, columnId:String, cellData:Object, event:JSEvent |  | Event executed when the right mouse button is clicked on a row/cell. 
 | onColumnStateChanged | columnState:String | | Called when the columns state is changed. |
 | onColumnDataChange | rowIndex:Number, columnIndex:Number, oldValue:Object, newValue:Object | Boolean | Event executed when the value of a cell is changed by editing. Return false to keep the cell in edit mode.|
 | onLazyLoadingGetRows | startRow:Number, endRow:Number, rowGroupCols:columnVO[], valueCols:columnVO[], pivotCols:columnVO[], pivotMode:Boolean, groupKeys:String[], filterModels:filterModelVO[], sortModels:sortModelVO[] | | Called when lazy loading is used, and new rows are requested to display. |
