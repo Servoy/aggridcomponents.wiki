@@ -140,6 +140,9 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Boolean        | pivotMode | false | Pivoting allows you to take a columns values and turn them into columns. |
 | IconConfig     | iconConfig | | Icons configuration options. |
 | String         | groupStyleClass | | Grouped column style Classes. |
+| Number         | groupWidth | 0 | Set the group column's width. Auto-size itself when the width is 0. |
+| Number         | groupMinWidth | | Set the group column's minimum width. |
+| Number         | groupMaxWidth | | Set the group column's maximum width. |
 | Boolean        | useLazyLoading | false | If lazy loading should be used. |
 | Boolean        | multiSelect | false | If multiselect can be used. |
 | Number         | headerHeight | 33 | Height of the table header. |
