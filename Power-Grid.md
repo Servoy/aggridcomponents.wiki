@@ -183,6 +183,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | Triggers a file download with the exported data in excel format. |
 | getColumnState | | String | Returns a json object as string with the current state of the columns. |
 | getSelectedRows | | Object[] | Returns the selected rows. |
+| setSelectedRows | rowIndexes:Number[] | | Sets selected rows (0-based). |
 | restoreColumnState | columnState:String | | Restore column state from json string columnState. |
 | appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | Used inside onLazyLoadingGetRows, to append new rows to the table. |
 | editCellAt | rowindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'rowindex' is the row index of the editing cell (0-based), 'columnindex' is the column index in the model of the editing cell (0-based)
