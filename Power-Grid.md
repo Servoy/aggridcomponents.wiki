@@ -185,7 +185,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | getColumnState | | String | Returns a json object as string with the current state of the columns. |
 | getSelectedRows | | Object[] | Returns the selected rows. |
 | setSelectedRows | rowIndexes:Number[] | | Sets selected rows (0-based). |
-| restoreColumnState | columnState:String | | Restore column state from json string columnState. |
+| restoreColumnState | columnState:String | | Restore column state from json string columnState. It won't re-create deleted columns. |
 | appendLazyRequestData | dataset:Dataset, lastRowIndex:Number | | Used inside onLazyLoadingGetRows, to append new rows to the table. |
 | editCellAt | rowindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'rowindex' is the row index of the editing cell (0-based), 'columnindex' is the column index in the model of the editing cell (0-based)
 | stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
