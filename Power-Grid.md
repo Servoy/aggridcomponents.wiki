@@ -176,7 +176,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| renderData | dataset:Dataset |  | Used to set the data of the table. |
+| renderData | dataset:Dataset, pks:String[] |  | Fills the table with data from a dataset. The column name from the dataset is used to match on the component column id. pks are optional list of dataprovider names, needed in case of using apis: updateRows and deleteRows (only NG2). |
 | newColumn | id:String, index:Number | Column | Creates a new column. |
 | deleteColumn | id:String | | Deletes column with id. |
 | getColumn | id:String, forChange:Boolean | Column | Gets column with id, if forChange is true, the returned column's properties can be changed. |
@@ -191,3 +191,6 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
 | getExpandedGroups | | groups:Object | Returns currently expanded groups as an object like {expandedGroupName1:{}, expandedGroupName2:{expandedSubGroupName2_1:{}, expandedSubGroupName2_2:{}}}
 | setExpandedGroups | groups:Object | | Sets expanded groups
+| newRows | rowsData:Object[], appendToBeginning:Boolean | | Create new rows (only NG2).|
+| updateRows | rowsData:Object[] | | Update rows - in order to work, pks needs to be set using renderData, and the rowsData objects needs to have pk (only NG2).|
+| deleteRows | rowsKey:Object[] | | Delete rows - in order to work, pks needs to be set using renderData, and the rowsKey objects needs to have pk (only NG2).|
