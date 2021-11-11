@@ -30,7 +30,7 @@ The *Func in Power Grid are functions defined as String and evaluated client-sid
 
 Example for the column's cellStyleClassFunc; a different styleClass is returned depending on the columnData.
 ```
-function cellStyleClassFuncStatusColor(rowIndex, rowData, field, columnData, event) {
+(function cellStyleClassFuncStatusColor(rowIndex, rowData, field, columnData, event) {
    if (!columnData) {
       return "";
    }
