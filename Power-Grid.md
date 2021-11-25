@@ -110,8 +110,8 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Boolean   | enablePivot | false | If the column can be used as pivot. |
 | Number    | pivotIndex | -1 | Set this in columns you want to pivot by. If only pivoting by one column, set this to any number (eg 0). If pivoting by multiple columns, set this to where you want this column to be in the order of pivots (eg 0 for first, 1 for second, and so on). |
 | String    | pivotComparatorFunc | | Function to sort the pivot columns. Arguments are always strings, the function should return -1 if valueA is smaller then valueB, 1, if greater and 0 if they are equals. Ex.: (function (valueA, valueB) { return 0 - valueA.localeCompare(valueB)}) |
-| String    | aggFunc | "" | Name of function to use for aggregation. One of [sum,min,max,first,last]. |
-| String    | aggCustomFunc | "" | Custom aggregate function. Ex.: (function (valuesArray) { return myAggValueNumber }) |
+| String    | aggFunc | | Name of function to use for aggregation. One of [sum,min,max,first,last]. |
+| String    | aggCustomFunc | | Custom aggregate function. Ex.: (function (valuesArray) { return myAggValueNumber }) |
 | Boolean   | enableFilter | false | If text based filter should be visible. |
 | Boolean   | enableSort | true | If the column can be sorted. |
 | Boolean   | enableResize | true | If the column can be resized. |
