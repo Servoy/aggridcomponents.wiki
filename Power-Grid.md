@@ -111,13 +111,14 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Number    | pivotIndex | -1 | Set this in columns you want to pivot by. If only pivoting by one column, set this to any number (eg 0). If pivoting by multiple columns, set this to where you want this column to be in the order of pivots (eg 0 for first, 1 for second, and so on). |
 | String    | pivotComparatorFunc | | Function to sort the pivot columns. Arguments are always strings, the function should return -1 if valueA is smaller then valueB, 1, if greater and 0 if they are equals. Ex.: (function (valueA, valueB) { return 0 - valueA.localeCompare(valueB)}) |
 | String    | aggFunc | "" | Name of function to use for aggregation. One of [sum,min,max,first,last]. |
+| String    | aggCustomFunc | "" | Custom aggregate function. Ex.: (function (valuesArray) { return myAggValueNumber }) |
 | Boolean   | enableFilter | false | If text based filter should be visible. |
 | Boolean   | enableSort | true | If the column can be sorted. |
 | Boolean   | enableResize | true | If the column can be resized. |
 | Boolean   | enableToolPanel | true | If the column should be visible in the tool panel. |
 | Boolean   | autoResize | true | If the column should auto resize when the table's width is changing. |
-| String    | cellStyleClassFunc | | Function to add style class to cell. Ex.: (function (idx, data, field, value, e) { return 'myStyle' }). |
-| String    | cellRendererFunc | | Function to change the cell rendering. Ex.: (function (idx, data, field, value, e) { return '<span>' + value + '</span>' }). |
+| String    | cellStyleClassFunc | | Function to add style class to cell. Ex.: (function (idx, data, field, value) { return 'myStyle' }). |
+| String    | cellRendererFunc | | Function to change the cell rendering. Ex.: (function (idx, data, field, value) { return '<span>' + value + '</span>' }). |
 | String    | format | | Format string as used in Servoy, for the type set in formatType. |
 | String    | formatType | TEXT | Type of data the format is applied on ( one of [TEXT, NUMBER, DATETIME] ). |
 | String          | editType | NONE | Type of editing used for that column. Can be one of the followings: NONE, TEXTFIELD, DATEPICKER, FORM, CHECKBOX. |
@@ -125,6 +126,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 | Boolean   | exportDisplayValue | false | If exportData api should export the display value (with format applied) instead of the raw data of the dataset. |
+| String    | valueGetterFunc | | Proxy function for getting the cell value from the model. Ex.: (function (idx, data, field, params) { return 'cell_value' }). |
 
 # Dataset Table Properties
 
