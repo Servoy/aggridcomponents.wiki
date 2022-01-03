@@ -199,3 +199,4 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | updateRows | rowsData:Object[] | | Update rows - in order to work, pks needs to be set using renderData, and the rowsData objects needs to have pk (only NG2).|
 | deleteRows | rowsKey:Object[] | | Delete rows - in order to work, pks needs to be set using renderData, and the rowsKey objects needs to have pk (only NG2).|
 | scrollToRow | rowData:Object | | Scroll viewport to matching row. rowData should have at least on attribute, used to find the viewport row to scroll to.
+| isPivotMode | | boolean | Returns pivot mode state.
