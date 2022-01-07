@@ -111,7 +111,6 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Number    | pivotIndex | -1 | Set this in columns you want to pivot by. If only pivoting by one column, set this to any number (eg 0). If pivoting by multiple columns, set this to where you want this column to be in the order of pivots (eg 0 for first, 1 for second, and so on). |
 | String    | pivotComparatorFunc | | Function to sort the pivot columns. Arguments are always strings, the function should return -1 if valueA is smaller then valueB, 1, if greater and 0 if they are equals. Ex.: (function (valueA, valueB) { return 0 - valueA.localeCompare(valueB)}) |
 | String    | aggFunc | | Name of function to use for aggregation. One of [sum,min,max,first,last]. |
-| String    | aggCustomFunc | | Custom aggregate function. Ex.: (function (valuesArray) { return myAggValueNumber }) |
 | Boolean   | enableFilter | false | If text based filter should be visible. |
 | Boolean   | enableSort | true | If the column can be sorted. |
 | Boolean   | enableResize | true | If the column can be resized. |
@@ -200,3 +199,4 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | deleteRows | rowsKey:Object[] | | Delete rows - in order to work, pks needs to be set using renderData, and the rowsKey objects needs to have pk (only NG2).|
 | scrollToRow | rowData:Object | | Scroll viewport to matching row. rowData should have at least on attribute, used to find the viewport row to scroll to.
 | isPivotMode | | boolean | Returns pivot mode state.
+| addAggCustomFuncs | aggFuncs:Object | | Add custom aggregate functions. Ex.: addAggCustomFuncs({ myAggregate: '(function (valuesArray) { return myAggValueNumber })'})|
