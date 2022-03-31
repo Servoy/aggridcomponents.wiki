@@ -184,6 +184,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | deleteColumn | id:String | | Deletes column with id. |
 | getColumn | id:String, forChange:Boolean | Column | Gets column with id, if forChange is true, the returned column's properties can be changed. |
 | getAllColumns | | Column[] | Returns all the columns. |
+| moveColumn | id:String, index:Number | | Moves column with id to the 0-based index
 | exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | Triggers a file download with the exported data in excel format. |
 | getColumnState | | String | Returns a json object as string with the current state of the columns. |
 | getSelectedRows | | Object[] | Returns the selected rows. |
