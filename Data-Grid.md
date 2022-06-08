@@ -132,6 +132,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 | DataProvider    | tooltip | | Tooltip used for cells. |
+| String          | filterType | null (NONE) | Type of filter used for that column. Can be one of the followings: null (NONE), TEXT, NUMBER, DATE, VALUELIST, RADIO. When TEXT is used, it is possible to filter on null values using '^' , or on null/empty string values using '^=' as value, along with equals or not equals operators. |
 
 # Grouping Table Properties
 
