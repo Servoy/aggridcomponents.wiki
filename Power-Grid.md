@@ -124,7 +124,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Form    | editForm | | Form used as custom editor. |
 | String    | id | | Used to set the column id (colId) property in the serialized column state json string of getColumnState and onColumnStateChanged. |
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
-| Boolean   | exportDisplayValue | false | If exportData api should export the display value (with format applied) instead of the raw data of the dataset. |
+| Boolean   | exportDisplayValue | false | If exportData api should export the display value (with format applied) instead of the raw data of the dataset. You may also need to add the 'stringType' to the styleClass of the column to force the exported value to be string. |
 | String    | valueGetterFunc | | Proxy function for getting the cell value from the model. Ex.: (function (idx, data, field, params) { return 'cell_value' }). |
 
 # Dataset Table Properties
@@ -185,7 +185,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | getColumn | id:String, forChange:Boolean | Column | Gets column with id, if forChange is true, the returned column's properties can be changed. |
 | getAllColumns | | Column[] | Returns all the columns. |
 | moveColumn | id:String, index:Number | | Moves column with id to the 0-based index
-| exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | Triggers a file download with the exported data in excel format. |
+| exportData | fileName:String, skipHeader:Boolean, columnGroups:Boolean, skipFooters:Boolean, skipGroups:Boolean, asCSV:Boolean | | Triggers a file download with the exported data in excel format. Check the column property exportDisplayValue if you want to export the values formatted according to the column's format property.|
 | getColumnState | | String | Returns a json object as string with the current state of the columns. |
 | getSelectedRows | | Object[] | Returns the selected rows. |
 | setSelectedRows | rowIndexes:Number[] | | Sets selected rows (0-based). |
