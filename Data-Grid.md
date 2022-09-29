@@ -169,7 +169,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | showGroupCount | false | When true the number of rows for groups is shown, beside the name. |
 | Boolean         | showLoadingIndicator | true | When true a data loading indicator is shown. The text that is shown can be customized by setting 'loadingOoo' in the localeText. |
 | Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
-| String[]        | rowDropZoneFor | | List of Data Grid names from where rows can be dropped to this grid. |
+| String[]        | rowDropZoneFor | | List of Data Grid names, prefixed with their parent form name, (ex. myForm.myGrid) from where rows can be dropped to this grid. |
 
 
 # Grouping Table Events
