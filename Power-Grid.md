@@ -128,7 +128,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String    | valueGetterFunc | | Proxy function for getting the cell value from the model. Ex.: (function (idx, data, field, params) { return 'cell_value' }). |
 | Boolean   | rowDrag | | Allow row dragging. |
 | String    | rowDragFunc | | Boolean function for allow/disallow row dragging. |
-| String    | rowDragText | | Text displayed during row dragging (by default the cell's value is shown). |
+| String    | rowDragText | | Name of the column from the dataset (dataprovider) used to get text displayed during row dragging (by default the cell's value is shown). |
 
 
 # Dataset Table Properties
