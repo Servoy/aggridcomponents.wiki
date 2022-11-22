@@ -133,9 +133,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 | DataProvider    | tooltip | | Tooltip used for cells. |
 | String          | filterType | null (NONE) | Type of filter used for that column. Can be one of the followings: null (NONE), TEXT, NUMBER, DATE, VALUELIST, RADIO. When TEXT is used, it is possible to filter on null values using '^' , or on null/empty string values using '^=' as value, along with equals or not equals operators. |
-| Boolean         | rowDrag | | Allow row dragging. |
-| DataProvider    | rowDragDataprovider | | Boolean dataprovider for allow/disallow row dragging. |
-| DataProvider    | rowDragText | | Text displayed during row dragging (by default the cell's value is shown). |
+| Boolean         | dndSource | | Allow dragging. |
+| DataProvider    | dndSourceDataprovider | | Boolean dataprovider for allow/disallow dragging. |
 
 # Grouping Table Properties
 
@@ -169,8 +168,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | showGroupCount | false | When true the number of rows for groups is shown, beside the name. |
 | Boolean         | showLoadingIndicator | true | When true a data loading indicator is shown. The text that is shown can be customized by setting 'loadingOoo' in the localeText. |
 | Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
-| String[]        | rowDropZoneFor | | List of Data Grid names, prefixed with their parent form name, (ex. myForm.myGrid) from where rows can be dropped to this grid. |
-
+| String          | onDragOverFunc | | Callback when dragging over a row - returns true whenever a drop is allowed. |
 
 # Grouping Table Events
 
@@ -186,7 +184,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onSort | columnIndexes:Number[], sorts:String[] | | Event executed when sort has changed.|
 | onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
 | onSelectedRowsChanged | | | Event executed when the row selection is changed. |
-| onDrop | sourceRecord:Object, targetRecord:Object, event:JSEvent | | Called when a record is dropped as a result of moving rows inside the grid or a drag-n-drop from another grid. |
+| onDrop | sourceRecord:Object, targetRecord:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
 
 # Grouping Table API
 
