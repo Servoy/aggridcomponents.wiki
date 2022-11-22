@@ -127,7 +127,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Boolean   | exportDisplayValue | false | If exportData api should export the display value (with format applied) instead of the raw data of the dataset. You may also need to add the 'stringType' to the styleClass of the column to force the exported value to be string. |
 | String    | valueGetterFunc | | Proxy function for getting the cell value from the model. Ex.: (function (idx, data, field, params) { return 'cell_value' }). |
 | Boolean   | dndSource | | Allow dragging. |
-| String    | dndSourceFunc | | Boolean function for allow/disallow dragging. |
+| String    | dndSourceFunc | | Boolean function for allow/disallow dragging. Ex. (function (idx, data, field) { return data[field] == true }). |
 
 # Dataset Table Properties
 
