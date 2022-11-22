@@ -126,10 +126,8 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | Map             | columnDef | | Map where additional column properties of ag-grid can be set (see https://www.ag-grid.com/javascript-grid-column-properties/ ). |
 | Boolean   | exportDisplayValue | false | If exportData api should export the display value (with format applied) instead of the raw data of the dataset. You may also need to add the 'stringType' to the styleClass of the column to force the exported value to be string. |
 | String    | valueGetterFunc | | Proxy function for getting the cell value from the model. Ex.: (function (idx, data, field, params) { return 'cell_value' }). |
-| Boolean   | rowDrag | | Allow row dragging. |
-| String    | rowDragFunc | | Boolean function for allow/disallow row dragging. |
-| String    | rowDragText | | Name of the column from the dataset (dataprovider) used to get text displayed during row dragging (by default the cell's value is shown). |
-
+| Boolean   | dndSource | | Allow dragging. |
+| String    | dndSourceFunc | | Boolean function for allow/disallow dragging. |
 
 # Dataset Table Properties
 
@@ -160,7 +158,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String          | arrowsUpDownMoveWhenEditing | NONE | Defines action on TEXTFIELD editor for up/down arrow keys. Can be one of the followings: NONE - editor's caret moves to start/end, NEXTCELL - starts editing the cell from the previos/next row, same column, if editable, else it just selects the row, NEXTEDITABLECELL - starts editing the cell from the first editable previous/next row, same column.
 | Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
 | String    | isEditableFunc | | Callback that returns the editable state of a cell. Ex.: (function (idx, data, field) { return data[field] == true }). |
-| String[]        | rowDropZoneFor | | List of Power Grid names, prefixed with their parent form name, (ex. myForm.myGrid) from where rows can be dropped to this grid. |
+| String    | onDragOverFunc | | Callback when dragging over a row - returns true whenever a drop is allowed. Ex. (function (src, dest, e) { return dest.id == 'myId';})
 
 
 
@@ -178,7 +176,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | onReady | | | Event executed when the table is ready to be shown. |
 | onColumnFormEditStarted | rowIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
 | onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
-| onDrop | sourceRow:Object, targetRow:Object, event:JSEvent | | Called when a record is dropped as a result of moving rows inside the grid or a drag-n-drop from another grid. |
+| onDrop | sourceRow:Object, targetRow:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
 
 
 
