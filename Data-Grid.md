@@ -169,6 +169,9 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | showLoadingIndicator | true | When true a data loading indicator is shown. The text that is shown can be customized by setting 'loadingOoo' in the localeText. |
 | Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
 | String          | onDragOverFunc | | Callback when dragging over a row - returns true whenever a drop is allowed. Ex. (function (src, dest, e) { return dest.id == 'myId';})
+| String          | checkboxEditorValueServerToClientFunc | | Callback to convert checkbox editor server data to client boolean value. Ex. (function (colid, value) { return colid == 'mycolumn' && value == 'yes';})
+| String          | checkboxEditorValueClientToServerFunc | | Callback to convert checkbox editor client boolean value to server data.. Ex. (function (colid, value) { return colid == 'mycolumn' && value ? 1 : 0;})
+
 
 # Grouping Table Events
 
@@ -208,3 +211,4 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | getColumnIndex | colId:String | Number |  Return the column index for the given column id. Can be used in combination with getColumnState to retrieve the column index for the column state with colId in the columnState object.
 | getExpandedGroups | | groups:Object | Returns currently expanded groups as an object like {expandedGroupName1:{}, expandedGroupName2:{expandedSubGroupName2_1:{}, expandedSubGroupName2_2:{}}}
 | setExpandedGroups | groups:Object | | Sets expanded groups
+| setFilterModel | filterModel:Object | | Set the filter model. This api maps to ag-grid's setFilterModel; for more details on the model's structure check this page: https://www.ag-grid.com/angular-data-grid/filter-api/ NOTE: The name of the columns from the model are the id properties of the column; to clear the filter, use an empty object ({}) as filterModel. |
