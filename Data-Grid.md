@@ -187,7 +187,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onSort | columnIndexes:Number[], sorts:String[] | | Event executed when sort has changed.|
 | onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
 | onSelectedRowsChanged | | | Event executed when the row selection is changed. |
-| onDrop | sourceRecord:Object, targetRecord:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
+| onDrop | sourceRecords:Object[], targetRecord:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
 
 # Grouping Table API
 
