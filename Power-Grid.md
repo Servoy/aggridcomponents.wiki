@@ -176,7 +176,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | onReady | | | Event executed when the table is ready to be shown. |
 | onColumnFormEditStarted | rowIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
 | onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
-| onDrop | sourceRow:Object, targetRow:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
+| onDrop | sourceRows:Object[], targetRow:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
 
 
 
