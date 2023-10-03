@@ -144,6 +144,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | enableColumnResize | true | Allow the user to resize columns. |
 | Boolean         | enableSorting | true | Enable column sorting by clickin on the column's header. |
 | Boolean         | groupUserEntireRow | true | When true the group takes the entire row. |
+| Boolean         | groupCheckbox | false | When true the group has checkbox for selecting/unselecting. |
 | String          | iconGroupContracted  | glyphicon glyphicon-plus ag-icon | Font Icon used as icon for the group row when is contracted. |
 | String          | iconGroupExpanded | glyphicon glyphicon-minus ag-icon | Font Icon used as icon for the group row when is expanded. |
 | String          | iconSortAscending | | Font Icon used when a column is sorted ascending. |
@@ -186,7 +187,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | onColumnFormEditStarted | foundsetIndex:Number, columnIndex:Number, value:Object | | Event executed when the column's form editor is started.|
 | onSort | columnIndexes:Number[], sorts:String[] | | Event executed when sort has changed.|
 | onRowGroupOpened | groupColumnIndexes:Number[], groupKeys:String[], isOpened:Boolean | | Event executed when group is opened/closed
-| onSelectedRowsChanged | | | Event executed when the row selection is changed. |
+| onSelectedRowsChanged | isgroupselection:Boolean, groupcolumnid:String, groupkey:Object, groupselection:Boolean | | Event executed when the row selection is changed. |
 | onDrop | sourceRecords:Object[], targetRecord:Object, event:JSEvent | | Called when a row is dropped as a result of a drag-n-drop. |
 
 # Grouping Table API
@@ -201,9 +202,12 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | newColumn | dataprovider:String, index:Number | Column | Creates a new column. |
 | removeColumn | index:Number | Boolean | Removes column at specified index. Returns whatever the remove was successfully. |
 | removeAllColumns | | Boolean | Removes all columns. Returns whatever the remove was successfully. |
-| moveColumn | id:String, index:Number | | Moves column with id to the 0-based index
+| moveColumn | id:String, index:Number | | Moves column with id to the 0-based index. |
 | getGroupedSelection | | Record[] | Returns the selected records in grouping mode. | 
-| editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based)
+| setGroupedSelection | selectedRecords:Record[] | | Set the selection in grouping mode. The table must be already in grouping mode, and the record already loaded (the group of the record expanded - see: setExpandedGroups). |
+| getGroupSelection | | Object[] | Returns the selected rows when in grouping mode. | 
+| setGroupSelection | selectedGroups:Object[] | | Set the selected groups when using groupCheckbox property. |
+| editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based). |
 | stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
 | scrollToSelection | | | Scroll to selected row. |
 | setReadOnly | readonly:Boolean, columnids:String[] | | Set the table read-only state. If no columnids is used, all columns read-only state is set, otherwise only for the columns specified. |
