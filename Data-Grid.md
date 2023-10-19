@@ -114,6 +114,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | String          | headerTooltip|  | The column's header tooltip. |
 | String    | headerGroup |  | Header group, that this column will be part of. |
 | String    | headerGroupStyleClass | | Header group style Class |
+| Boolean    | headerCheckbox | | When true the column has checkbox for selecting/unselecting all rows |
 | Number          | rowGroupIndex  | -1 | Set the rowGroupIndex to group on the column; the index defines the order of the group when there are multiple grouped columns. The index is 0-based. Set the rowGroupIndex to -1 when the column is not used as group criteria.
 | String          | styleClass      | ag-fresh | Table style Classes. |
 | DataProvider    | styleClassDataprovider | | Use a Servoy calculation as styleClassDataprovider to set styleClass conditionally to the table cell. The calculation should return the class name (or names) to be applied to the table cell. |
@@ -205,8 +206,8 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | moveColumn | id:String, index:Number | | Moves column with id to the 0-based index. |
 | getGroupedSelection | | Record[] | Returns the selected records in grouping mode. | 
 | setGroupedSelection | selectedRecords:Record[] | | Set the selection in grouping mode. The table must be already in grouping mode, and the record already loaded (the group of the record expanded - see: setExpandedGroups). |
-| getGroupSelection | | Object[] | Returns the selected rows when in grouping mode. | 
-| setGroupSelection | selectedGroups:Object[] | | Set the selected groups when using groupCheckbox property. |
+| getCheckboxGroupSelection | | Object[] | Returns the selected rows when in grouping mode. | 
+| setCheckboxGroupSelection | selectedGroups:Object[] | | Set the selected headers/groups when using headerCheckbox/groupCheckbox property. |
 | editCellAt | foundsetindex:Number, columnindex:Number | | Start cell editing (only works when the table is not in grouping mode). 'foundsetindex' is the foundset row index of the editing cell (1-based), 'columnindex' is the column index in the model of the editing cell (0-based). |
 | stopCellEditing | cancel:Boolean | |  If a cell is editing, it stops the editing; use cancel 'true' to cancel the editing (ie don't accept changes). |
 | scrollToSelection | | | Scroll to selected row. |
