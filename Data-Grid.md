@@ -110,6 +110,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | enableRowGroup | true  | Allow the user to group or ungroup the column. |
 | String          | format |  | The format to be use for the dataprovider. |
 | String          | headerStyleClass     |  | The column's header style Classes. |
+| Number          | headerGroupIndex     |  | Position of header group, 0-based"; by default it is placed at the end. |
 | String          | headerTitle     |  | The column's header text. |
 | String          | headerTooltip|  | The column's header tooltip. |
 | String    | headerGroup |  | Header group, that this column will be part of. |
