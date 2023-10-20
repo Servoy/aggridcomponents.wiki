@@ -97,6 +97,7 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String    | headerGroupStyleClass | | Header group style Class |
 | String    | headerTitle | | The column's header text. |
 | String    | headerStyleClass | | The column's header style Classes. |
+| Number    | headerGroupIndex     |  | Position of header group, 0-based"; by default it is placed at the end. |
 | String    | headerTooltip | | The column's header tooltip. |
 | String    | dataprovider | | Name of the column from the dataset used to display data for this column. |
 | String    | tooltip | | Name of the column from the dataset used to display tooltips for this column. |
