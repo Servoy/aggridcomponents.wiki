@@ -100,6 +100,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | .ag-column-drop-cell-text      | style the label in the droppable column of the row group panel |
 | .ag-column-drop-cell-button    | style the remove button in the droppable column of the row group panel |
 | .ag-table-header-tooltip    | style the header column tooltip |
+| .ag-table-cell-tooltip    | style the column cell tooltip |
 
 
 # Column
