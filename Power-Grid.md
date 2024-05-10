@@ -159,8 +159,9 @@ To update the edited cell value with the result of the form editor, the 'setForm
 | String          | arrowsUpDownMoveWhenEditing | NONE | Defines action on TEXTFIELD editor for up/down arrow keys. Can be one of the followings: NONE - editor's caret moves to start/end, NEXTCELL - starts editing the cell from the previos/next row, same column, if editable, else it just selects the row, NEXTEDITABLECELL - starts editing the cell from the first editable previous/next row, same column.
 | Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
 | String    | isEditableFunc | | Callback that returns the editable state of a cell. Ex.: (function (idx, data, field) { return data[field] == true }). |
-| String    | onDragOverFunc | | Callback when dragging over a row - returns true whenever a drop is allowed. Ex. (function (src, dest, e) { return dest.id == 'myId';})
-
+| String          | onDragOverFunc | | Callback when dragging over a row - returns one of the strings: 'copy', 'move', 'none' depending on the allowed drag operation. Ex. (function (src, dest, e) { return dest.id == 'myId' ? 'copy' : 'none';})
+| String          | onDragGetImageFunc | | Called when row(s) drag-n-drop is started, to get the drag image as an html code. Ex. (function (src, e) { return '&lt;div&gt;Dragging ' +  src.length + '  records&lt;/div&gt;';})
+|
 
 
 # Dataset Table Events
