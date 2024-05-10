@@ -173,7 +173,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | Boolean         | showLoadingIndicator | true | When true a data loading indicator is shown. The text that is shown can be customized by setting 'loadingOoo' in the localeText. |
 | Boolean         | editNextCellOnEnter | false | If start editing next cell on ENTER (when in TEXTFIELD editor). |
 | String          | onDragOverFunc | | Callback when dragging over a row - returns one of the strings: 'copy', 'move', 'none' depending on the allowed drag operation. Ex. (function (src, dest, e) { return dest.id == 'myId' ? 'copy' : 'none';})
-| String          | onDragGetImageFunc | | Called when row(s) drag-n-drop is started, to get the drag image as an html code. Ex. (function (src, e) { return '<div style=&quote;padding: 10px;&quote;><b>Dragging ' +  src.length + '  records</b></div>';})
+| String          | onDragGetImageFunc | | Called when row(s) drag-n-drop is started, to get the drag image as an html code. Ex. (function (src, e) { return '&lt;div&gt;Dragging ' +  src.length + '  records&lt;/div&gt;';})
 | String          | checkboxEditorValueServerToClientFunc | | Callback to convert checkbox editor server data to client boolean value. Ex. (function (colid, value) { return colid == 'mycolumn' && value == 'yes';})
 | String          | checkboxEditorValueClientToServerFunc | | Callback to convert checkbox editor client boolean value to server data.. Ex. (function (colid, value) { return colid == 'mycolumn' && value ? 1 : 0;})
 
